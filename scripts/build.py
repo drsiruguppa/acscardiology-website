@@ -69,11 +69,11 @@ def brand_logo_html(practice: dict[str, Any], lang: str, *, variant: str = "head
     alt = esc(f'{practice["shortName"]} — {loc(practice["name"], lang)}')
     if variant == "footer":
         src = asset_url("assets/images/acs-logo-light.png")
-        return f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="126" height="44">'
+        return f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="149" height="52">'
     src = asset_url("assets/images/acs-logo.png")
     if variant == "referral":
-        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="132" height="46">'
-    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="109" height="38">'
+        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="149" height="52">'
+    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="212" height="74">'
 
 
 def ecg_svg() -> str:
@@ -258,18 +258,14 @@ def render_layout(
   </div>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container header-brand-row">
       <a class="brand" href="{route_url('', lang)}">
         {brand_logo_html(practice, lang, variant="header")}
       </a>
 
-      <nav class="main-nav" aria-label="{"Primary navigation" if lang == "en" else "Navegación principal"}">
-        {nav_links_desktop}
-      </nav>
-
       <div class="header-ctas">
-        <a class="btn btn-outline btn-sm" href="{esc(practice['epic']['myChartUrl'])}" target="_blank" rel="noopener noreferrer">{esc(t["cta"]["myChart"])}</a>
-        <a class="btn btn-primary btn-sm" href="{esc(practice['contact']['phoneHref'])}">{esc(practice["contact"]["phoneDisplay"])}</a>
+        <a class="btn btn-outline" href="{esc(practice['epic']['myChartUrl'])}" target="_blank" rel="noopener noreferrer">{"MyChart Login" if lang == "en" else "Acceso a MyChart"}</a>
+        <a class="btn btn-primary" href="{esc(practice['contact']['phoneHref'])}">{esc(t["cta"]["callOffice"])}</a>
       </div>
 
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">
@@ -288,6 +284,17 @@ def render_layout(
       </div>
     </div>
   </header>
+
+  <div class="nav-bar">
+    <div class="container nav-bar-inner">
+      <nav class="main-nav" aria-label="{"Primary navigation" if lang == "en" else "Navegación principal"}">
+        {nav_links_desktop}
+      </nav>
+      <div class="nav-bar-quick">
+        <a href="{route_url('programs/womens-heart', lang)}">{"Women's Heart Program →" if lang == "en" else "Salud Cardíaca Femenina →"}</a>
+      </div>
+    </div>
+  </div>
 
   <main id="main-content">
     {body_html}
