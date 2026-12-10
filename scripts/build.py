@@ -57,15 +57,18 @@ def alt_lang(lang: str) -> str:
     return "es" if lang == "en" else "en"
 
 
-def brand_logo_svg() -> str:
-    return (
-        '<svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">'
-        '<rect width="64" height="64" rx="14" fill="#1E212A"/>'
-        '<path d="M40 12a20 20 0 1 0 0 40 16 16 0 1 1 0-40Z" fill="#D59B5D"/>'
-        '<text x="34" y="38" text-anchor="middle" font-family="Newsreader, Georgia, serif" '
-        'font-size="16" font-weight="600" fill="#FAF6F0" letter-spacing="0.5">ACS</text>'
-        "</svg>"
-    )
+def brand_logo_html(practice: dict[str, Any], lang: str, *, variant: str = "header") -> str:
+    alt = esc(f'{practice["shortName"]} — {loc(practice["name"], lang)}')
+    src = asset_url("assets/images/acs-logo.jpg")
+    if variant == "footer":
+        return (
+            '<span class="footer-logo-wrap">'
+            f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="1192" height="417">'
+            "</span>"
+        )
+    if variant == "referral":
+        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="1192" height="417">'
+    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="1192" height="417">'
 
 
 def ecg_svg() -> str:
@@ -252,11 +255,7 @@ def render_layout(
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="{route_url('', lang)}">
-        {brand_logo_svg()}
-        <span class="brand-text">
-          <span class="brand-title">{esc(practice["shortName"])}</span>
-          <span class="brand-sub">{"Central California" if lang == "en" else "California Central"}</span>
-        </span>
+        {brand_logo_html(practice, lang, variant="header")}
       </a>
 
       <nav class="main-nav" aria-label="{"Primary navigation" if lang == "en" else "Navegación principal"}">
@@ -293,12 +292,8 @@ def render_layout(
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a class="brand" href="{route_url('', lang)}" style="margin-bottom:1rem;">
-            {brand_logo_svg()}
-            <span class="brand-text">
-              <span class="brand-title" style="color:#fff;">{esc(practice["shortName"])}</span>
-              <span class="brand-sub" style="color:var(--gold-light);">{esc(loc(practice["name"], lang))}</span>
-            </span>
+          <a class="brand" href="{route_url('', lang)}" style="margin-bottom:1.15rem;">
+            {brand_logo_html(practice, lang, variant="footer")}
           </a>
           <p style="color:var(--ink-on-dark-muted);max-width:38ch;margin-bottom:1.15rem;">{esc(t["footer"]["practiceSummary"])}</p>
           <div class="btn-group">
@@ -1034,8 +1029,9 @@ def render_referral_form(
         <div class="referral-sheet">
           <div class="referral-sheet-header">
             <div>
-              <h1 style="font-size:1.65rem;margin-bottom:0.25rem;">{esc(rf["title"])}</h1>
-              <p style="font-size:0.88rem;margin-bottom:0;color:var(--ink-secondary);">{esc(loc(practice["name"], lang))}<br>{esc(practice["address"]["full"])}</p>
+              {brand_logo_html(practice, lang, variant="referral")}
+              <h1 style="font-size:1.55rem;margin-bottom:0.25rem;">{esc(rf["title"])}</h1>
+              <p style="font-size:0.88rem;margin-bottom:0;color:var(--ink-secondary);">{esc(practice["address"]["full"])}</p>
             </div>
             <div style="text-align:right;font-size:0.88rem;">
               <strong style="color:var(--terracotta-dark);font-size:1rem;">FAX: {esc(practice["contact"]["faxDisplay"])}</strong><br>

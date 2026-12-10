@@ -382,31 +382,33 @@ p {
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 44px;
-  height: 44px;
-  flex-shrink: 0;
+.brand-logo-img {
+  height: 50px;
+  width: auto;
+  display: block;
+  mix-blend-mode: multiply;
 }
 
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
+.footer-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  padding: 0.55rem 0.9rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
 }
 
-.brand-title {
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--ink);
+.footer-logo-img {
+  height: 46px;
+  width: auto;
+  display: block;
 }
 
-.brand-sub {
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
+.referral-logo-img {
+  height: 52px;
+  width: auto;
+  display: block;
+  margin-bottom: 0.55rem;
 }
 
 .main-nav {
@@ -1256,8 +1258,8 @@ p {
   .utility-sep {
     display: none;
   }
-  .brand-sub {
-    display: none;
+  .brand-logo-img {
+    height: 40px;
   }
   .data-table thead {
     display: none;
