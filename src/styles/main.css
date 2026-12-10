@@ -302,7 +302,7 @@ p {
 .utility-bar {
   background: var(--bg-charcoal);
   color: var(--ink-on-dark-muted);
-  font-size: 0.83rem;
+  font-size: 0.78rem;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -310,8 +310,8 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 0.5rem 0;
+  gap: 0.85rem;
+  padding: 0.3rem 0;
   flex-wrap: wrap;
 }
 
@@ -369,75 +369,80 @@ p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
-  padding: 0.85rem 0;
+  gap: 1.5rem;
+  padding: 0.5rem 0;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.78rem;
   text-decoration: none;
   color: var(--ink);
   flex-shrink: 0;
 }
 
 .brand-logo-img {
-  height: 50px;
+  height: 38px;
   width: auto;
   display: block;
-  mix-blend-mode: multiply;
-}
-
-.footer-logo-wrap {
-  display: inline-flex;
-  align-items: center;
-  background: #ffffff;
-  padding: 0.55rem 0.9rem;
-  border-radius: 10px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
 }
 
 .footer-logo-img {
-  height: 46px;
+  height: 44px;
   width: auto;
   display: block;
 }
 
 .referral-logo-img {
-  height: 52px;
+  height: 46px;
   width: auto;
   display: block;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.5rem;
 }
 
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 0.18rem;
+  gap: 0.35rem;
 }
 
 .main-nav a {
-  color: var(--ink-secondary);
+  position: relative;
+  color: var(--ink);
   text-decoration: none;
-  font-size: 0.87rem;
+  font-size: 0.94rem;
   font-weight: 600;
-  padding: 0.42rem 0.62rem;
+  padding: 0.46rem 0.78rem;
   border-radius: var(--radius-sm);
   white-space: nowrap;
   transition: background var(--transition), color var(--transition);
 }
 
-.main-nav a:hover,
-.main-nav a[aria-current="page"] {
+.main-nav a:hover {
   color: var(--terracotta);
   background: var(--terracotta-soft);
+}
+
+.main-nav a[aria-current="page"] {
+  color: var(--terracotta-dark);
+  background: var(--terracotta-soft);
+}
+
+.main-nav a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 0.78rem;
+  right: 0.78rem;
+  bottom: 0.16rem;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--terracotta);
 }
 
 .header-ctas {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: 0.5rem;
   flex-shrink: 0;
 }
 
@@ -1259,7 +1264,7 @@ p {
     display: none;
   }
   .brand-logo-img {
-    height: 40px;
+    height: 32px;
   }
   .data-table thead {
     display: none;

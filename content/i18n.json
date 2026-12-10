@@ -6,14 +6,14 @@
       "home": "Home",
       "programs": "Programs",
       "team": "Our Team",
-      "services": "Services & Test Prep",
-      "education": "Patient Education",
+      "services": "Services",
+      "education": "Education",
       "referring": "Referring Providers",
       "contact": "Contact"
     },
     "cta": {
       "callOffice": "Call (559) 571-1524",
-      "myChart": "MyChart Login",
+      "myChart": "MyChart",
       "schedule": "Appointments",
       "referPatient": "Refer a Patient",
       "viewPrep": "View Test Prep",
@@ -172,15 +172,15 @@
     "nav": {
       "home": "Inicio",
       "programs": "Programas",
-      "team": "Nuestro Equipo",
-      "services": "Servicios y Preparación",
-      "education": "Educación al Paciente",
+      "team": "Equipo",
+      "services": "Servicios",
+      "education": "Educación",
       "referring": "Médicos Referentes",
       "contact": "Contacto"
     },
     "cta": {
       "callOffice": "Llamar (559) 571-1524",
-      "myChart": "Acceso a MyChart",
+      "myChart": "MyChart",
       "schedule": "Citas",
       "referPatient": "Referir a un Paciente",
       "viewPrep": "Ver Preparación",

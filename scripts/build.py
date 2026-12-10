@@ -59,16 +59,13 @@ def alt_lang(lang: str) -> str:
 
 def brand_logo_html(practice: dict[str, Any], lang: str, *, variant: str = "header") -> str:
     alt = esc(f'{practice["shortName"]} — {loc(practice["name"], lang)}')
-    src = asset_url("assets/images/acs-logo.jpg")
     if variant == "footer":
-        return (
-            '<span class="footer-logo-wrap">'
-            f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="1192" height="417">'
-            "</span>"
-        )
+        src = asset_url("assets/images/acs-logo-light.png")
+        return f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="1138" height="398">'
+    src = asset_url("assets/images/acs-logo.png")
     if variant == "referral":
-        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="1192" height="417">'
-    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="1192" height="417">'
+        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="1138" height="398">'
+    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="1138" height="398">'
 
 
 def ecg_svg() -> str:
@@ -264,7 +261,7 @@ def render_layout(
 
       <div class="header-ctas">
         <a class="btn btn-outline btn-sm" href="{esc(practice['epic']['myChartUrl'])}" target="_blank" rel="noopener noreferrer">{esc(t["cta"]["myChart"])}</a>
-        <a class="btn btn-primary btn-sm" href="{esc(practice['contact']['phoneHref'])}">{esc(t["cta"]["callOffice"])}</a>
+        <a class="btn btn-primary btn-sm" href="{esc(practice['contact']['phoneHref'])}">{esc(practice["contact"]["phoneDisplay"])}</a>
       </div>
 
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-drawer">
