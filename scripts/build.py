@@ -73,7 +73,7 @@ def brand_logo_html(practice: dict[str, Any], lang: str, *, variant: str = "head
     src = asset_url("assets/images/acs-logo.png")
     if variant == "referral":
         return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="149" height="52">'
-    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="212" height="74">'
+    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="280" height="98">'
 
 
 def ecg_svg() -> str:

@@ -365,7 +365,7 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
-  padding: 0.9rem 0;
+  padding: 1.1rem 0;
 }
 
 .brand {
@@ -377,7 +377,7 @@ p {
 }
 
 .brand-logo-img {
-  height: 74px;
+  height: 98px;
   width: auto;
   display: block;
 }
@@ -1273,7 +1273,7 @@ p {
     padding: 0.55rem 0;
   }
   .brand-logo-img {
-    height: 46px;
+    height: 54px;
   }
   .nav-toggle {
     display: inline-flex;
@@ -1305,7 +1305,7 @@ p {
     display: none;
   }
   .brand-logo-img {
-    height: 42px;
+    height: 48px;
   }
   .data-table thead {
     display: none;
