@@ -1,0 +1,315 @@
+{
+  "providers": [
+    {
+      "id": "teresa-daniele",
+      "name": "Teresa Daniele, MD, FACC",
+      "shortName": "Dr. Teresa Daniele",
+      "initials": "TD",
+      "photo": null,
+      "photoAlt": {
+        "en": "Portrait of Dr. Teresa Daniele, MD, FACC",
+        "es": "Retrato de la Dra. Teresa Daniele, MD, FACC"
+      },
+      "role": {
+        "en": "Cardiologist · Women's Cardiovascular Health & Preventive Cardiology",
+        "es": "Cardióloga · Salud Cardiovascular de la Mujer y Cardiología Preventiva"
+      },
+      "featuredBadge": {
+        "en": "Women's Cardiovascular Health & Preventive Cardiology",
+        "es": "Salud Cardiovascular de la Mujer y Cardiología Preventiva"
+      },
+      "specialties": {
+        "en": [
+          "Women's Cardiovascular Health",
+          "General & Preventive Cardiology",
+          "Echocardiography",
+          "Nuclear Cardiology"
+        ],
+        "es": [
+          "Salud Cardiovascular de la Mujer",
+          "Cardiología General y Preventiva",
+          "Ecocardiografía",
+          "Cardiología Nuclear"
+        ]
+      },
+      "certifications": {
+        "en": [
+          "Board Certified in Cardiovascular Disease",
+          "Board Certified in Echocardiography",
+          "Board Certified in Nuclear Cardiology",
+          "Fellow of the American College of Cardiology (FACC)"
+        ],
+        "es": [
+          "Certificada en Enfermedades Cardiovasculares",
+          "Certificada en Ecocardiografía",
+          "Certificada en Cardiología Nuclear",
+          "Miembro del Colegio Americano de Cardiología (FACC)"
+        ]
+      },
+      "privileges": {
+        "en": "All Community Health System hospitals (Community Regional Medical Center, Clovis Community Medical Center, Fresno Heart & Surgical Hospital)",
+        "es": "Todos los hospitales de Community Health System (Community Regional, Clovis Community, Fresno Heart & Surgical Hospital)"
+      },
+      "bio": {
+        "en": [
+          "Board-certified in Cardiovascular Disease, Nuclear Cardiology, and Echocardiography, Dr. Teresa Daniele combines deep clinical expertise with attentive, individualized heart care for patients across Clovis and Fresno.",
+          "A nationally recognized leader in cardiovascular medicine, Dr. Daniele has served as President and Northern Governor of the California Chapter of the American College of Cardiology and founded Fresno's dedicated Women & Cardiovascular Disease Program.",
+          "Earlier in her career, she served as Clinical Professor of Medicine and Chief of Cardiology and Fellowship Program Director in Fresno, mentoring generations of Central Valley cardiologists."
+        ],
+        "es": [
+          "Certificada en Enfermedades Cardiovasculares, Cardiología Nuclear y Ecocardiografía, la Dra. Teresa Daniele combina amplia experiencia clínica con una atención cercana y personalizada para pacientes de Clovis y Fresno.",
+          "Líder reconocida en medicina cardiovascular, ha sido Presidenta y Gobernadora del Norte del Capítulo de California del Colegio Americano de Cardiología y fundó el Programa de la Mujer y Enfermedad Cardiovascular en Fresno.",
+          "Anteriormente en su trayectoria, se desempeñó como Jefa de Cardiología y Directora de Especialidad en Fresno, formando a generaciones de cardiólogos del Valle Central."
+        ]
+      }
+    },
+    {
+      "id": "siri-kunchakarra",
+      "name": "Siri Kunchakarra, MD",
+      "shortName": "Dr. Siri Kunchakarra",
+      "initials": "SK",
+      "photo": null,
+      "photoAlt": {
+        "en": "Portrait of Dr. Siri Kunchakarra, MD",
+        "es": "Retrato de la Dra. Siri Kunchakarra, MD"
+      },
+      "role": {
+        "en": "Cardiologist · Cardio-Oncology, Advanced Cardiac Imaging & Women's Heart",
+        "es": "Cardióloga · Cardio-Oncología, Imagen Cardíaca Avanzada y Salud Femenina"
+      },
+      "featuredBadge": {
+        "en": "Cardio-Oncology & Multimodality Imaging · Women's Heart",
+        "es": "Cardio-Oncología e Imagen Multimodal · Salud Cardíaca Femenina"
+      },
+      "specialties": {
+        "en": [
+          "Cardio-Oncology",
+          "Advanced Cardiac Imaging (Cardiac CT & Cardiac MRI)",
+          "Women's Cardiovascular Health",
+          "Echocardiography & Nuclear Cardiology"
+        ],
+        "es": [
+          "Cardio-Oncología",
+          "Imagen Cardíaca Avanzada (TC Cardíaca y RM Cardíaca)",
+          "Salud Cardiovascular de la Mujer",
+          "Ecocardiografía y Cardiología Nuclear"
+        ]
+      },
+      "certifications": {
+        "en": [
+          "Board Certified in Cardiovascular Medicine",
+          "Board Certified in Internal Medicine",
+          "Board Certified in Echocardiography & Nuclear Cardiology",
+          "Board Certified in Cardiac CT & Cardiac MRI"
+        ],
+        "es": [
+          "Certificada en Medicina Cardiovascular",
+          "Certificada en Medicina Interna",
+          "Certificada en Ecocardiografía y Cardiología Nuclear",
+          "Certificada en Tomografía Cardíaca (TC) y Resonancia Magnética Cardíaca (RM)"
+        ]
+      },
+      "privileges": {
+        "en": "All Community Health System hospitals + Saint Agnes Medical Center",
+        "es": "Todos los hospitales de Community Health System + Saint Agnes Medical Center"
+      },
+      "bio": {
+        "en": [
+          "With rare six-way board certification spanning Internal Medicine, Cardiovascular Medicine, Echocardiography, Nuclear Cardiology, Cardiac CT, and Cardiac MRI, Dr. Siri Kunchakarra brings precision multimodality diagnostics to complex cardiac care in the Central Valley.",
+          "Alongside Dr. Daniele, she expands access to female-led cardiology care in Fresno and Clovis, partnering closely with oncologists and primary care physicians to protect heart health before, during, and after cancer therapy.",
+          "Prior to entering private practice, she served as Associate Program Director for Adult Cardiovascular Disease training in Fresno and established the region's Cardiac Oncology Program as founding Medical Director."
+        ],
+        "es": [
+          "Con certificaciones excepcionales en Medicina Interna, Medicina Cardiovascular, Ecocardiografía, Cardiología Nuclear, TC Cardíaca y RM Cardíaca, la Dra. Siri Kunchakarra aporta diagnósticos multimodales de alta precisión al Valle Central.",
+          "Junto con la Dra. Daniele, amplía el acceso a atención cardiológica liderada por médicas especialistas en Fresno y Clovis, colaborando estrechamente con oncólogos y médicos de cabecera.",
+          "Antes de la práctica privada, fue Directora Asociada de la Especialidad en Cardiología en Fresno y estableció el Programa de Cardio-Oncología de la región como Directora Médica fundadora."
+        ]
+      }
+    },
+    {
+      "id": "richard-kiel",
+      "name": "Richard Kiel, MD",
+      "shortName": "Dr. Richard Kiel",
+      "initials": "RK",
+      "photo": null,
+      "photoAlt": {
+        "en": "Portrait of Dr. Richard Kiel, MD",
+        "es": "Retrato del Dr. Richard Kiel, MD"
+      },
+      "role": {
+        "en": "Cardiologist · Advanced Heart Failure & Transplant Cardiology",
+        "es": "Cardiólogo · Insuficiencia Cardíaca Avanzada y Cardiología de Trasplante"
+      },
+      "featuredBadge": {
+        "en": "Advanced Heart Failure, LVAD & Transplant Specialist",
+        "es": "Especialista en Insuficiencia Cardíaca Avanzada, LVAD y Trasplante"
+      },
+      "specialties": {
+        "en": [
+          "Advanced Heart Failure & Cardiomyopathies",
+          "Heart Transplant Evaluations",
+          "LVAD Co-Management",
+          "CardioMEMS Remote Hemodynamic Monitoring"
+        ],
+        "es": [
+          "Insuficiencia Cardíaca Avanzada y Miocardiopatías",
+          "Evaluaciones de Trasplante Cardíaco",
+          "Manejo Integral de LVAD",
+          "Monitoreo Remoto CardioMEMS"
+        ]
+      },
+      "certifications": {
+        "en": [
+          "Board Certified in Advanced Heart Failure & Transplant Cardiology",
+          "Board Certified in Cardiovascular Disease",
+          "Board Certified in Internal Medicine",
+          "ACGME Fellowship Trained at UCSF (Advanced Heart Failure & Transplant)"
+        ],
+        "es": [
+          "Certificado en Insuficiencia Cardíaca Avanzada y Cardiología de Trasplante",
+          "Certificado en Enfermedades Cardiovasculares",
+          "Certificado en Medicina Interna",
+          "Especialidad ACGME en UCSF (Insuficiencia Cardíaca Avanzada y Trasplante)"
+        ]
+      },
+      "privileges": {
+        "en": "All Community Health System hospitals (Community Regional Medical Center, Clovis Community Medical Center, Fresno Heart & Surgical Hospital)",
+        "es": "Todos los hospitales de Community Health System (Community Regional, Clovis Community, Fresno Heart & Surgical Hospital)"
+      },
+      "bio": {
+        "en": [
+          "Triple board-certified in Internal Medicine, Cardiovascular Disease, and Advanced Heart Failure and Transplant Cardiology, Dr. Richard Kiel delivers specialized heart failure care directly to patients in Clovis and Fresno.",
+          "Dr. Kiel leads comprehensive management of complex cardiomyopathies, guideline-directed medical therapy optimization, CardioMEMS remote monitoring, left ventricular assist devices (LVADs), and heart transplant evaluations.",
+          "He completed ACGME-accredited fellowship training in Advanced Heart Failure and Transplant Cardiology at UCSF and previously served as Cardiology Fellowship Program Director in Fresno."
+        ],
+        "es": [
+          "Con triple certificación en Medicina Interna, Enfermedades Cardiovasculares e Insuficiencia Cardíaca Avanzada y Cardiología de Trasplante, el Dr. Richard Kiel brinda atención especializada a pacientes de Clovis y Fresno.",
+          "Lidera el manejo integral de miocardiopatías complejas, optimización terapéutica, monitoreo remoto CardioMEMS, dispositivos de asistencia ventricular izquierda (LVAD) y evaluaciones de trasplante cardíaco.",
+          "Completó su subespecialidad acreditada por ACGME en Insuficiencia Cardíaca Avanzada y Trasplante en UCSF y se desempeñó anteriormente como Director del Programa de Especialidad en Cardiología en Fresno."
+        ]
+      }
+    },
+    {
+      "id": "nurse-practitioner",
+      "placeholder": true,
+      "name": "[Nurse Practitioner Name, MSN, NP-C]",
+      "shortName": "Cardiology Nurse Practitioner",
+      "initials": "NP",
+      "photo": null,
+      "photoAlt": {
+        "en": "Portrait of ACS Cardiology Nurse Practitioner",
+        "es": "Retrato de la Enfermera Practicante de ACS Cardiology"
+      },
+      "role": {
+        "en": "Cardiology Nurse Practitioner · Continuity of Care & Follow-Up",
+        "es": "Enfermera Practicante en Cardiología · Continuidad y Seguimiento"
+      },
+      "featuredBadge": {
+        "en": "Expanded Access & Continuity of Care",
+        "es": "Mayor Acceso y Continuidad de Cuidado"
+      },
+      "specialties": {
+        "en": [
+          "Outpatient Cardiology Follow-Up",
+          "Heart Failure & Hypertension Optimization",
+          "Patient Education & Preventive Coaching",
+          "Timely Symptom & Medication Management"
+        ],
+        "es": [
+          "Seguimiento Cardiológico Ambulatorio",
+          "Optimización de Insuficiencia Cardíaca e Hipertensión",
+          "Educación al Paciente y Prevención",
+          "Manejo Oportuno de Síntomas y Medicamentos"
+        ]
+      },
+      "certifications": {
+        "en": [
+          "[Confirm NP degrees & national board certification]",
+          "Collaborative Practice with ACS Cardiology Physicians"
+        ],
+        "es": [
+          "[Confirmar títulos y certificación nacional de NP]",
+          "Práctica Colaborativa con los Cardiólogos de ACS Cardiology"
+        ]
+      },
+      "privileges": {
+        "en": "Outpatient Clinic — Clovis, CA",
+        "es": "Clínica Ambulatoria — Clovis, CA"
+      },
+      "bio": {
+        "en": [
+          "Working side-by-side with Drs. Daniele, Kunchakarra, and Kiel, our Cardiology Nurse Practitioner expands timely appointment availability, supports medication titration, and provides thorough, compassionate follow-up care.",
+          "[Profile placeholder: Replace with the Nurse Practitioner's full name, credentials, clinical background, and portrait photo in content/providers.json.]"
+        ],
+        "es": [
+          "Trabajando estrechamente con los Dres. Daniele, Kunchakarra y Kiel, nuestra Enfermera Practicante amplía la disponibilidad oportuna de citas, apoya el ajuste de medicamentos y brinda seguimiento cercano y compasivo.",
+          "[Espacio provisional: Actualizar con el nombre completo, credenciales, biografía y fotografía en content/providers.json.]"
+        ]
+      }
+    }
+  ],
+  "careTeam": {
+    "eyebrow": {
+      "en": "The Heart of Our Practice",
+      "es": "El Corazón de Nuestra Práctica"
+    },
+    "title": {
+      "en": "Dedicated Clinical & Patient Care Staff",
+      "es": "Un Equipo Clínico y Administrativo Comprometido"
+    },
+    "subtitle": {
+      "en": "Exceptional cardiology care depends on far more than physician credentials. Our medical assistants, diagnostic technologists, and front-office coordinators know our patients by name and guide every visit with warmth, clarity, and follow-through.",
+      "es": "El cuidado cardíaco excepcional depende mucho más que de los títulos médicos. Nuestros asistentes médicos, tecnólogos de diagnóstico y coordinadores conocen a nuestros pacientes por su nombre y acompañan cada visita con calidez y claridad."
+    },
+    "pillars": [
+      {
+        "title": {
+          "en": "Seamless Care Coordination",
+          "es": "Coordinación Fluida del Cuidado"
+        },
+        "body": {
+          "en": "From prior authorizations and hospital test scheduling to timely communication with your primary care doctor, our coordinators handle the logistics so you can focus on healing.",
+          "es": "Desde autorizaciones previas y programación de estudios hospitalarios hasta la comunicación oportuna con su médico de cabecera, nuestros coordinadores se encargan de cada detalle."
+        }
+      },
+      {
+        "title": {
+          "en": "Calm, Attentive Diagnostic Testing",
+          "es": "Estudios Diagnósticos con Calma y Cuidado"
+        },
+        "body": {
+          "en": "Heart testing can feel intimidating. Our experienced in-office technologists explain every step of your echocardiogram, stress test, or monitor placement with patience and reassurance.",
+          "es": "Los estudios del corazón pueden generar ansiedad. Nuestros tecnólogos explican cada paso de su ecocardiograma, prueba de esfuerzo o monitor cardíaco con paciencia y tranquilidad."
+        }
+      },
+      {
+        "title": {
+          "en": "Responsive, Human Communication",
+          "es": "Comunicación Cercana y Humana"
+        },
+        "body": {
+          "en": "When you call our Clovis office or message us through MyChart, you reach a committed team that works directly alongside your cardiologist every single day.",
+          "es": "Al llamar a nuestra oficina en Clovis o enviar un mensaje por MyChart, se comunica con un equipo dedicado que trabaja diariamente codo a codo con su cardiólogo."
+        }
+      }
+    ],
+    "officePhotos": [
+      {
+        "id": "care-team-group",
+        "photo": null,
+        "caption": {
+          "en": "Our Clovis Care Team — real team photo slot (add src/assets/images/care-team.jpg)",
+          "es": "Nuestro Equipo en Clovis — espacio para foto real del equipo"
+        }
+      },
+      {
+        "id": "clinic-space",
+        "photo": null,
+        "caption": {
+          "en": "Welcoming Clovis Office & In-Office Diagnostic Suite — real office photo slot",
+          "es": "Nuestra Oficina en Clovis y Sala de Diagnóstico — espacio para foto real"
+        }
+      }
+    ]
+  }
+}

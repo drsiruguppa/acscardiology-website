@@ -1,0 +1,210 @@
+{
+  "conditionsOverview": [
+    {
+      "name": { "en": "Hypertension & Hyperlipidemia", "es": "Hipertensión y Colesterol Alto" },
+      "blurb": { "en": "Precision blood pressure and lipid management to lower lifelong heart and stroke risk.", "es": "Control de precisión de la presión arterial y los lípidos para reducir el riesgo cardíaco y cerebral." }
+    },
+    {
+      "name": { "en": "Prevention of Heart Disease", "es": "Prevención de Enfermedad Cardíaca" },
+      "blurb": { "en": "Personalized risk assessment, calcium scoring, and proactive cardiometabolic prevention.", "es": "Evaluación personalizada de riesgo, score de calcio y prevención cardiometabólica." }
+    },
+    {
+      "name": { "en": "Women's Heart & Microvascular Disease", "es": "Salud Cardíaca Femenina y Enfermedad Microvascular" },
+      "blurb": { "en": "Dedicated evaluation of atypical symptoms, pregnancy-linked risk, and microvascular angina.", "es": "Evaluación dedicada de síntomas atípicos, riesgo tras el embarazo y angina microvascular." }
+    },
+    {
+      "name": { "en": "Congestive Heart Failure", "es": "Insuficiencia Cardíaca Congestiva" },
+      "blurb": { "en": "Fellowship-trained heart failure care, GDMT optimization, and CardioMEMS monitoring.", "es": "Manejo especializado de insuficiencia cardíaca, optimización terapéutica y CardioMEMS." }
+    },
+    {
+      "name": { "en": "Cardiomyopathies", "es": "Miocardiopatías" },
+      "blurb": { "en": "Diagnosis and longitudinal management of dilated, hypertrophic, and infiltrative heart muscle disease.", "es": "Diagnóstico y seguimiento de miocardiopatías dilatadas, hipertróficas e infiltrativas." }
+    },
+    {
+      "name": { "en": "Coronary Artery Disease", "es": "Enfermedad Coronaria" },
+      "blurb": { "en": "Comprehensive ischemic testing, risk reduction, and post-stent or post-bypass follow-up.", "es": "Pruebas de isquemia, reducción de riesgo y seguimiento tras stent o cirugía de bypass." }
+    },
+    {
+      "name": { "en": "Valvular Heart Disease", "es": "Enfermedad Valvular Cardíaca" },
+      "blurb": { "en": "Serial echocardiographic surveillance and timely coordination for structural heart repair.", "es": "Vigilancia ecocardiográfica periódica y coordinación oportuna para reparación valvular." }
+    },
+    {
+      "name": { "en": "Cardio-Oncology", "es": "Cardio-Oncología" },
+      "blurb": { "en": "Protecting heart function before, during, and after chemotherapy, immunotherapy, or radiation.", "es": "Protección de la función cardíaca antes, durante y después de quimioterapia o radiación." }
+    },
+    {
+      "name": { "en": "Arrhythmias & Atrial Fibrillation", "es": "Arritmias y Fibrilación Auricular" },
+      "blurb": { "en": "Ambulatory rhythm monitoring, stroke-prevention guidance, and device clinic follow-up.", "es": "Monitoreo ambulatorio del ritmo, prevención de derrame cerebral y clínica de dispositivos." }
+    },
+    {
+      "name": { "en": "LVAD & Heart Transplant Care", "es": "Cuidado de LVAD y Trasplante Cardíaco" },
+      "blurb": { "en": "Experienced local evaluation and co-management for patients with advanced therapies.", "es": "Evaluación y manejo local especializado para pacientes con terapias avanzadas." }
+    }
+  ],
+  "guides": [
+    {
+      "id": "hypertension",
+      "number": "01",
+      "title": { "en": "Hypertension & High Cholesterol", "es": "Hipertensión y Colesterol Alto" },
+      "summary": {
+        "en": "High blood pressure and elevated cholesterol rarely cause early symptoms, yet quietly strain arteries over years. Early, steady control protects the heart, brain, and kidneys.",
+        "es": "La presión alta y el colesterol elevado rara vez causan síntomas tempranos, pero desgastan las arterias con los años. El control constante protege corazón, cerebro y riñones."
+      },
+      "keyPoints": {
+        "en": [
+          "Check blood pressure at home with an upper-arm cuff after sitting quietly for 5 minutes, feet flat, arm supported at heart level.",
+          "Reduce hidden sodium (restaurant meals, canned soups, deli meats) and prioritize vegetables, beans, whole grains, and lean proteins.",
+          "Bring your 7-day home blood pressure log and exact medication bottles to every visit so your cardiologist can fine-tune dosing safely."
+        ],
+        "es": [
+          "Mida su presión en casa con un brazalete de brazo después de descansar sentado 5 minutos con los pies apoyados y el brazo a la altura del corazón.",
+          "Reduzca el sodio oculto (comidas procesadas, sopas enlatadas, embutidos) y priorice verduras, frijoles, granos integrales y proteínas magras.",
+          "Traiga su registro de presión de 7 días y sus frascos de medicamentos a cada consulta para ajustar dosis con seguridad."
+        ]
+      },
+      "cardioSmartUrl": "https://www.cardiosmart.org/topics/high-blood-pressure",
+      "cardioSmartLabel": { "en": "ACC CardioSmart: High Blood Pressure", "es": "ACC CardioSmart: Presión Arterial Alta" }
+    },
+    {
+      "id": "heart-failure",
+      "number": "02",
+      "title": { "en": "Congestive Heart Failure", "es": "Insuficiencia Cardíaca Congestiva" },
+      "summary": {
+        "en": "Heart failure means the heart is working harder than it should to pump or fill with blood—not that the heart has stopped. Modern guideline-directed medications and daily self-checks dramatically improve energy and longevity.",
+        "es": "La insuficiencia cardíaca significa que el corazón trabaja con mayor esfuerzo para bombear o llenarse—no que se haya detenido. Los medicamentos modernos y el seguimiento diario mejoran mucho la calidad de vida."
+      },
+      "keyPoints": {
+        "en": [
+          "Weigh yourself every morning after using the restroom and before eating, wearing similar clothing.",
+          "Call our office at (559) 571-1524 if you gain 2–3 pounds overnight or 5 pounds in a week, notice worsening ankle swelling, or need extra pillows to breathe comfortably at night.",
+          "Take prescribed heart failure medications consistently—and never stop or skip doses without speaking with your cardiology team."
+        ],
+        "es": [
+          "Pésese cada mañana después de ir al baño y antes de desayunar, con ropa similar.",
+          "Llame a nuestra oficina al (559) 571-1524 si sube 2–3 libras de un día a otro o 5 libras en una semana, nota mayor hinchazón en tobillos o necesita más almohadas para dormir.",
+          "Tome sus medicamentos de manera constante y nunca los suspenda sin hablar con su equipo de cardiología."
+        ]
+      },
+      "cardioSmartUrl": "https://www.cardiosmart.org/topics/heart-failure",
+      "cardioSmartLabel": { "en": "ACC CardioSmart: Heart Failure", "es": "ACC CardioSmart: Insuficiencia Cardíaca" }
+    },
+    {
+      "id": "prevention",
+      "number": "03",
+      "title": { "en": "Prevention of Heart Disease", "es": "Prevención de Enfermedad Cardíaca" },
+      "summary": {
+        "en": "The majority of premature heart attacks and strokes are preventable when risk factors—blood pressure, ApoB/LDL cholesterol, diabetes, sleep, tobacco, and family history—are identified early.",
+        "es": "La mayoría de los infartos y derrames prematuros se pueden prevenir cuando se detectan a tiempo factores como presión arterial, colesterol, diabetes, sueño, tabaco y antecedentes familiares."
+      },
+      "keyPoints": {
+        "en": [
+          "Know your core numbers: blood pressure, fasting lipid panel (LDL/HDL/triglycerides), hemoglobin A1C, and family history of early heart disease.",
+          "Aim for 150 minutes per week of moderate aerobic movement (such as brisk walking) plus two light strength-training sessions as cleared by your physician.",
+          "Ask whether advanced screening—such as a Coronary Artery Calcium Score or Lipoprotein(a) test—fits your personal risk profile."
+        ],
+        "es": [
+          "Conozca sus números clave: presión arterial, perfil de lípidos, hemoglobina A1C y antecedentes familiares.",
+          "Procure 150 minutos semanales de actividad aeróbica moderada (como caminar a paso firme) según aprobación de su médico.",
+          "Pregunte si pruebas preventivas como el Score de Calcio Coronario o Lipoproteína(a) son adecuadas para usted."
+        ]
+      },
+      "cardioSmartUrl": "https://www.cardiosmart.org/topics/healthy-living",
+      "cardioSmartLabel": { "en": "ACC CardioSmart: Healthy Living & Prevention", "es": "ACC CardioSmart: Vida Saludable y Prevención" }
+    },
+    {
+      "id": "womens-health",
+      "number": "04",
+      "title": { "en": "Women's Cardiovascular Health", "es": "Salud Cardiovascular de la Mujer" },
+      "summary": {
+        "en": "Cardiovascular disease is the #1 health threat to women—yet women often experience subtle symptoms and unique life-stage risk factors that deserve specialized female-led cardiology care.",
+        "es": "La enfermedad cardiovascular es la principal amenaza para la salud de la mujer, con síntomas frecuentemente sutiles y factores de riesgo únicos en cada etapa de la vida."
+      },
+      "keyPoints": {
+        "en": [
+          "In addition to chest pressure, women's cardiac warning signs can include unusual fatigue, shortness of breath, nausea, indigestion, or jaw, neck, or upper back discomfort.",
+          "Pregnancy complications—including preeclampsia, gestational hypertension, and gestational diabetes—are important long-term signals that warrant proactive heart follow-up.",
+          "Hormonal transitions around menopause can raise LDL cholesterol and blood pressure even in women with previously normal readings."
+        ],
+        "es": [
+          "Además de presión en el pecho, las señales en mujeres pueden incluir fatiga inusual, falta de aire, náuseas o molestia en mandíbula, cuello o espalda alta.",
+          "Complicaciones del embarazo como preeclampsia, hipertensión o diabetes gestacional son señales importantes para el seguimiento cardíaco a largo plazo.",
+          "Los cambios hormonales en la menopausia pueden elevar el colesterol y la presión arterial incluso si antes eran normales."
+        ]
+      },
+      "cardioSmartUrl": "https://www.cardiosmart.org/topics/women-and-heart-disease",
+      "cardioSmartLabel": { "en": "ACC CardioSmart: Women & Heart Disease", "es": "ACC CardioSmart: Mujeres y Enfermedad Cardíaca" }
+    },
+    {
+      "id": "cardio-oncology",
+      "number": "05",
+      "title": { "en": "Cardio-Oncology: Protecting Your Heart During Cancer Care", "es": "Cardio-Oncología: Cuidando su Corazón Durante el Tratamiento Oncológico" },
+      "summary": {
+        "en": "Close partnership between your oncologist and cardio-oncologist allows you to receive optimal cancer therapy while proactively monitoring and protecting your heart.",
+        "es": "La colaboración estrecha entre su oncólogo y su cardio-oncóloga permite recibir el mejor tratamiento contra el cáncer mientras protegemos activamente su corazón."
+      },
+      "keyPoints": {
+        "en": [
+          "A baseline heart evaluation before starting certain chemotherapies, targeted treatments, immunotherapies, or chest radiation establishes a personalized safety roadmap.",
+          "Report new shortness of breath, leg swelling, rapid heart rate, or elevated blood pressure promptly—early cardioprotective adjustments often let cancer treatment continue uninterrupted.",
+          "Long-term cancer survivors benefit from periodic cardiovascular screening tailored to past therapy."
+        ],
+        "es": [
+          "Una evaluación cardíaca inicial antes de ciertos tratamientos oncológicos establece un plan personalizado de protección.",
+          "Reporte pronto falta de aire, hinchazón en piernas, taquicardia o subida de presión; los ajustes tempranos suelen permitir continuar el tratamiento sin interrupciones.",
+          "Los sobrevivientes de cáncer a largo plazo se benefician de seguimiento cardiovascular adaptado a su historial."
+        ]
+      },
+      "cardioSmartUrl": "https://www.cardiosmart.org/topics/cancer-treatment-and-your-heart",
+      "cardioSmartLabel": { "en": "ACC CardioSmart: Cancer Treatment & Your Heart", "es": "ACC CardioSmart: Cáncer y Salud del Corazón" }
+    },
+    {
+      "id": "weight-wellness",
+      "number": "06",
+      "title": { "en": "Weight Management & Cardiometabolic Wellness", "es": "Control de Peso y Bienestar Cardiometabólico" },
+      "summary": {
+        "en": "Even modest, sustainable improvements in nutrition, sleep, movement, and metabolic health can measurably reduce blood pressure, inflammation, and cardiovascular risk.",
+        "es": "Incluso mejoras modestas y sostenibles en alimentación, sueño, movimiento y salud metabólica reducen de forma medible la presión arterial y el riesgo cardiovascular."
+      },
+      "keyPoints": {
+        "en": [
+          "Focus on Mediterranean-style whole foods: colorful vegetables, berries, legumes, nuts, olive oil, fish, and whole grains rather than restrictive fad diets.",
+          "Quality sleep (7–8 hours) and screening for obstructive sleep apnea play a major role in controlling resistant hypertension, atrial fibrillation, and weight.",
+          "Discuss evidence-based medical and lifestyle weight-management strategies with your cardiology provider as part of a comprehensive heart plan."
+        ],
+        "es": [
+          "Priorice una alimentación estilo mediterráneo: verduras, frutas, legumbres, nueces, aceite de oliva, pescado y granos integrales en lugar de dietas extremas.",
+          "Un buen descanso (7–8 horas) y evaluar la apnea del sueño ayudan a controlar hipertensión, fibrilación auricular y peso.",
+          "Converse con su equipo de cardiología sobre estrategias médicas y de estilo de vida basadas en evidencia."
+        ]
+      },
+      "cardioSmartUrl": "https://www.cardiosmart.org/topics/healthy-living/eat-better",
+      "cardioSmartLabel": { "en": "ACC CardioSmart: Heart-Healthy Nutrition", "es": "ACC CardioSmart: Nutrición Saludable para el Corazón" }
+    }
+  ],
+  "externalResources": [
+    {
+      "name": "American College of Cardiology — CardioSmart",
+      "url": "https://www.cardiosmart.org/",
+      "description": {
+        "en": "Trusted, cardiologist-authored patient guides, condition summaries, and shared decision-making tools.",
+        "es": "Guías confiables escritas por cardiólogos, resúmenes de condiciones y herramientas educativas."
+      }
+    },
+    {
+      "name": "American Heart Association (AHA)",
+      "url": "https://www.heart.org/",
+      "description": {
+        "en": "Heart-healthy recipes, blood pressure tracking sheets, and warning-sign education in English and Spanish.",
+        "es": "Recetas saludables para el corazón, guías de presión arterial y educación en inglés y español."
+      }
+    },
+    {
+      "name": "WomenHeart — The National Coalition for Women with Heart Disease",
+      "url": "https://www.womenheart.org/",
+      "description": {
+        "en": "Peer support networks and specialized educational resources dedicated to women living with or at risk for heart disease.",
+        "es": "Redes de apoyo y recursos educativos dedicados a mujeres con enfermedad cardíaca o factores de riesgo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "en": {
+    "langCode": "en",
+    "otherLangLabel": "Español",
+    "nav": {
+      "home": "Home",
+      "programs": "Programs",
+      "team": "Our Team",
+      "services": "Services & Test Prep",
+      "education": "Patient Education",
+      "referring": "Referring Providers",
+      "contact": "Contact"
+    },
+    "cta": {
+      "callOffice": "Call (559) 571-1524",
+      "myChart": "MyChart Login",
+      "schedule": "Appointments",
+      "referPatient": "Refer a Patient",
+      "viewPrep": "View Test Prep",
+      "exploreProgram": "Explore Program",
+      "meetTeam": "Meet Our Full Team",
+      "allServices": "View All 14 Services & Test Prep",
+      "printReferral": "Open Printable Referral Form",
+      "directions": "Get Directions"
+    },
+    "home": {
+      "metaTitle": "ACS Cardiology | Cardiologists in Clovis & Fresno, CA",
+      "metaDesc": "Advanced Cardiovascular Specialists of Central California in Clovis, CA. Specialized Women's Heart Care, Cardio-Oncology, Advanced Cardiac Imaging, and Advanced Heart Failure.",
+      "heroEyebrow": "Clovis & Fresno · Central California",
+      "heroTitle": "Specialized Cardiology, Grounded in Personal Care",
+      "heroLead": "Led by three board-certified cardiologists—including two female cardiologists—joined by our Cardiology Nurse Practitioner and a deeply committed clinical staff. Comprehensive diagnostics, Women's Heart Health, Cardio-Oncology, and Advanced Heart Failure in one welcoming Clovis office.",
+      "trustBar": [
+        { "value": "Two Female Cardiologists", "label": "Dedicated Women's Cardiovascular Health in Fresno & Clovis" },
+        { "value": "Subspecialty Depth", "label": "Women's Heart, Cardio-Oncology, Cardiac CT/MRI & Advanced Heart Failure" },
+        { "value": "Community Health System Epic", "label": "Seamless MyChart Access & Regional Hospital Continuity" },
+        { "value": "In-Office Diagnostic Suite", "label": "Echo, Stress, Nuclear, Vascular & Rhythm Monitoring Under One Roof" }
+      ],
+      "pillarsEyebrow": "Signature Clinical Programs",
+      "pillarsTitle": "Focused Subspecialty Care Close to Home",
+      "pillarsSubtitle": "Whether you are seeking proactive prevention, female-led heart care, heart protection during cancer treatment, or advanced heart failure expertise, our team brings specialized cardiovascular care right to Clovis.",
+      "conditionsEyebrow": "Conditions We Evaluate & Treat",
+      "conditionsTitle": "Comprehensive Cardiovascular Care Across Every Stage",
+      "teamEyebrow": "Meet Your Specialists",
+      "teamTitle": "Physicians Who Listen—Backed by an Extraordinary Care Team",
+      "teamSubtitle": "Patients consistently tell us two things stand out at ACS Cardiology: the caliber of our board-certified specialists and the warmth and dedication of the staff who care for them at every visit.",
+      "hospitalsEyebrow": "Hospital Affiliations & Epic Integration",
+      "hospitalsTitle": "Seamless Inpatient & Outpatient Continuity",
+      "hospitalsLead": "We operate on Community Health System's Epic EHR, keeping your outpatient records, hospital imaging, and MyChart portal connected across the Fresno–Clovis region.",
+      "appointmentBannerEyebrow": "Two Simple Ways to Connect",
+      "appointmentBannerTitle": "Ready to Schedule or Check In?",
+      "appointmentBannerLead": "To protect your privacy and avoid unencrypted medical web forms, we coordinate appointments directly by phone and through Community Health System's secure MyChart portal."
+    },
+    "teamPage": {
+      "metaTitle": "Our Team & Cardiologists | ACS Cardiology — Clovis, CA",
+      "metaDesc": "Meet Dr. Teresa Daniele, Dr. Siri Kunchakarra, Dr. Richard Kiel, our Cardiology Nurse Practitioner, and the dedicated staff at ACS Cardiology in Clovis, CA.",
+      "eyebrow": "Our Specialists & Staff",
+      "title": "Experienced Specialists, Compassionate Care",
+      "lead": "Three board-certified cardiologists joined by our Nurse Practitioner and a deeply committed team of medical assistants, technologists, and patient coordinators.",
+      "certificationsLabel": "Board Certifications & Fellowships",
+      "specialtiesLabel": "Clinical Focus",
+      "privilegesLabel": "Hospital Privileges"
+    },
+    "servicesPage": {
+      "metaTitle": "Cardiology Services & Diagnostic Test Prep | ACS Cardiology",
+      "metaDesc": "In-office echocardiography, treadmill stress echo, nuclear stress testing, Holter/event monitors, vascular ultrasound, device clinic, and Cardiac CT/MRI in Clovis & Fresno, CA.",
+      "eyebrow": "Diagnostics & Preventive Programs",
+      "title": "Services & Patient Test Preparation",
+      "lead": "Most heart testing is performed comfortably right inside our Clovis suite by our own experienced technologists—with clear, step-by-step preparation instructions for every test.",
+      "inOfficeHeading": "In-Office Diagnostics & Device Clinic",
+      "hospitalHeading": "Hospital-Based Advanced Imaging (ACS Interpreted)",
+      "preventiveHeading": "Preventive Cardiology & Wellness",
+      "prepBadge": "Prep Instructions Included",
+      "durationLabel": "Typical Time",
+      "whatItIsLabel": "What It Is",
+      "whatToExpectLabel": "What to Expect",
+      "howToPrepareLabel": "How to Prepare",
+      "reviewedByLabel": "Clinical Review",
+      "backToServices": "← Back to All Services & Test Prep"
+    },
+    "educationPage": {
+      "metaTitle": "Patient Heart Education | ACS Cardiology — Clovis & Fresno",
+      "metaDesc": "Physician-curated patient guides on hypertension, heart failure, women's heart health, cardio-oncology, prevention, and wellness from ACS Cardiology.",
+      "eyebrow": "Patient Education Library",
+      "title": "Clear, Practical Heart Health Guides",
+      "lead": "Straightforward guidance designed to help you prepare for visits, track key numbers at home, and partner actively with your cardiology team—paired with trusted American College of Cardiology CardioSmart resources.",
+      "keyTakeawaysLabel": "Practical Steps for Patients",
+      "trustedLinksHeading": "Trusted National Cardiology Resources",
+      "disclaimer": "Educational information on this page is for general patient learning and does not replace individualized medical advice from your cardiologist. If you experience urgent symptoms, call 911."
+    },
+    "referringPage": {
+      "metaTitle": "For Referring Physicians | ACS Cardiology — Clovis & Fresno, CA",
+      "metaDesc": "Refer patients to ACS Cardiology in Clovis, CA via fax (559) 853-6659 or Community Health System Epic. Women's Cardiology, Cardio-Oncology, Advanced Imaging & Advanced Heart Failure.",
+      "eyebrow": "For Referring Physicians & Care Teams",
+      "title": "Seamless Specialty Referrals & Direct Collaboration",
+      "lead": "We partner closely with Central Valley primary care physicians, oncologists, OB/GYNs, and hospitalists—providing timely consultations, clear diagnostic reporting, and shared Epic visibility.",
+      "howToReferTitle": "How to Send a Referral",
+      "faxCardTitle": "Fax Referral (All External Practices)",
+      "faxSteps": [
+        "Fax completed referral request and supporting clinical records to (559) 853-6659.",
+        "Include patient demographics, insurance card copy (front/back), recent progress note, relevant labs, EKG, and prior echo/imaging reports.",
+        "For urgent clinical questions or expedited cardio-oncology / heart failure consults, please call our office directly at (559) 571-1524."
+      ],
+      "epicCardTitle": "Community Health System Epic Users",
+      "epicSteps": [
+        "Practices within the Community Health System Epic network can route referrals directly through Epic to Advanced Cardiovascular Specialists of Central California (Clovis).",
+        "All consultation notes, in-office echo/stress reports, and diagnostic results flow cleanly within Epic for seamless shared care."
+      ],
+      "routingTitle": "Subspecialty Referral Routing Guide",
+      "routingSubtitle": "Unsure which specialist best matches your patient's clinical need? Use this quick guide or mark 'First Available / Triage by Subspecialty' on the referral form.",
+      "routingRows": [
+        {
+          "program": "Women's Cardiovascular Health & Preventive Cardiology",
+          "indications": "Atypical chest pain/dyspnea in women, microvascular disease, post-preeclampsia/gestational risk, perimenopausal risk assessment, general & preventive cardiology",
+          "specialists": "Dr. Teresa Daniele, MD, FACC · Dr. Siri Kunchakarra, MD"
+        },
+        {
+          "program": "Cardio-Oncology & Advanced Cardiac Imaging",
+          "indications": "Baseline or active-therapy cancer cardiotoxicity monitoring (anthracyclines, HER2, immunotherapy, chest RT), Coronary CTA, Cardiac MRI",
+          "specialists": "Dr. Siri Kunchakarra, MD (Privileges at Community Health System & Saint Agnes)"
+        },
+        {
+          "program": "Advanced Heart Failure, Cardiomyopathy & Transplant",
+          "indications": "HFrEF / HFpEF optimization, recurrent HF admissions, complex/infiltrative cardiomyopathy, CardioMEMS, LVAD co-management, transplant evaluation",
+          "specialists": "Dr. Richard Kiel, MD"
+        },
+        {
+          "program": "General Cardiology, Rhythm Monitoring & Follow-Up",
+          "indications": "Hypertension, hyperlipidemia, CAD, valvular surveillance, AFib/arrhythmia monitoring, device clinic, transitional follow-up",
+          "specialists": "All ACS Physicians & Cardiology Nurse Practitioner"
+        }
+      ]
+    },
+    "referralForm": {
+      "metaTitle": "Printable Physician Referral Form | ACS Cardiology",
+      "title": "Physician Referral Request Form",
+      "subtitle": "Please fax completed form with demographics, insurance card, recent clinical note, EKG, and pertinent imaging to (559) 853-6659.",
+      "printBtn": "Print / Save as PDF",
+      "backBtn": "← Back to Referring Providers"
+    },
+    "contactPage": {
+      "metaTitle": "Contact, Hours & MyChart | ACS Cardiology — Clovis, CA",
+      "metaDesc": "Visit ACS Cardiology at 729 N. Medical Center Dr W, Suite 221, Clovis, CA 93611. Call (559) 571-1524 or sign in to Community Health System MyChart.",
+      "eyebrow": "Patients & Contact",
+      "title": "Visit Our Clovis Office or Connect via MyChart",
+      "lead": "To protect patient privacy, we do not use unencrypted web contact forms. Reach our team directly by phone for new appointments, or use Community Health System's secure MyChart portal for existing patient care.",
+      "newPatientsTitle": "New Patients & Appointment Scheduling",
+      "newPatientsBody": "Call our Clovis office directly during business hours. Our front-office coordinators will verify insurance, confirm whether a primary care referral is required, and let you know what to bring to your first appointment.",
+      "existingPatientsTitle": "Existing Patients — Secure MyChart Portal",
+      "existingPatientsBody": "Log in to Community Health System's MyChart (or the MyHealthMate app) to message your care team, view lab and imaging results, request prescription renewals, and pay statements securely.",
+      "officeDetailsTitle": "Location, Hours & Direct Numbers",
+      "hoursLabel": "Office Hours",
+      "insuranceTitle": "Insurance & First-Visit Preparation",
+      "firstVisitItems": [
+        "Photo ID and current health insurance card(s)",
+        "Complete list of current medications and dosages (or bring your bottles)",
+        "Recent outside lab results, EKGs, or hospital discharge summaries (if outside Community Health System)",
+        "A short list of your top questions or recent home blood pressure readings"
+      ]
+    },
+    "footer": {
+      "practiceSummary": "Independent cardiology practice serving Clovis, Fresno, and Central California with Women's Heart Health, Cardio-Oncology, Advanced Cardiac Imaging, and Advanced Heart Failure care.",
+      "navHeading": "Explore",
+      "programsHeading": "Clinical Programs",
+      "contactHeading": "Clovis Office",
+      "copyright": "Advanced Cardiovascular Specialists of Central California. All rights reserved.",
+      "phiNote": "This website is strictly informational and does not collect or store personal health information (PHI)."
+    }
+  },
+  "es": {
+    "langCode": "es",
+    "otherLangLabel": "English",
+    "nav": {
+      "home": "Inicio",
+      "programs": "Programas",
+      "team": "Nuestro Equipo",
+      "services": "Servicios y Preparación",
+      "education": "Educación al Paciente",
+      "referring": "Médicos Referentes",
+      "contact": "Contacto"
+    },
+    "cta": {
+      "callOffice": "Llamar (559) 571-1524",
+      "myChart": "Acceso a MyChart",
+      "schedule": "Citas",
+      "referPatient": "Referir a un Paciente",
+      "viewPrep": "Ver Preparación",
+      "exploreProgram": "Ver Programa",
+      "meetTeam": "Conocer a Todo el Equipo",
+      "allServices": "Ver los 14 Servicios y Preparaciones",
+      "printReferral": "Abrir Formulario de Referencia Imprimible",
+      "directions": "Cómo Llegar"
+    },
+    "home": {
+      "metaTitle": "ACS Cardiology | Cardiólogos en Clovis y Fresno, CA",
+      "metaDesc": "Especialistas Cardiovasculares Avanzados de California Central en Clovis, CA. Salud Cardíaca de la Mujer, Cardio-Oncología, Imagen Cardíaca Avanzada e Insuficiencia Cardíaca Avanzada.",
+      "heroEyebrow": "Clovis y Fresno · California Central",
+      "heroTitle": "Cardiología Especializada, con Atención Cercana y Humana",
+      "heroLead": "Dirigido por tres cardiólogos certificados—incluyendo dos cardiólogas especialistas—junto con nuestra Enfermera Practicante y un equipo clínico excepcional. Diagnóstico integral, Salud Cardíaca Femenina, Cardio-Oncología e Insuficiencia Cardíaca Avanzada en Clovis.",
+      "trustBar": [
+        { "value": "Dos Cardiólogas Especialistas", "label": "Atención dedicada a la Salud Cardiovascular de la Mujer en Fresno y Clovis" },
+        { "value": "Subespecialidades Avanzadas", "label": "Salud Femenina, Cardio-Oncología, TC/RM Cardíaca e Insuficiencia Cardíaca" },
+        { "value": "Epic de Community Health System", "label": "Portal MyChart integrado y continuidad hospitalaria regional" },
+        { "value": "Diagnóstico en Nuestra Oficina", "label": "Eco, Esfuerzo, Nuclear, Vascular y Monitoreo en un Solo Lugar" }
+      ],
+      "pillarsEyebrow": "Programas Clínicos Insignia",
+      "pillarsTitle": "Atención Subespecializada Cerca de Casa",
+      "pillarsSubtitle": "Ya sea que busque prevención proactiva, cardiología femenina, protección cardíaca durante el cáncer o manejo de insuficiencia cardíaca avanzada, nuestro equipo ofrece atención de excelencia en Clovis.",
+      "conditionsEyebrow": "Condiciones que Evaluamos y Tratamos",
+      "conditionsTitle": "Cuidado Cardiovascular Integral en Cada Etapa",
+      "teamEyebrow": "Conozca a sus Especialistas",
+      "teamTitle": "Médicos que Escuchan—Respaldados por un Equipo Comprometido",
+      "teamSubtitle": "Nuestros pacientes destacan dos pilares de ACS Cardiology: la experiencia de nuestros cardiólogos certificados y la calidez y entrega del personal que los atiende en cada visita.",
+      "hospitalsEyebrow": "Afiliaciones Hospitalarias e Integración con Epic",
+      "hospitalsTitle": "Continuidad Fluida Entre Consultorio y Hospital",
+      "hospitalsLead": "Operamos con el expediente electrónico Epic de Community Health System, manteniendo conectados sus estudios, notas clínicas y portal MyChart en toda la región de Fresno y Clovis.",
+      "appointmentBannerEyebrow": "Dos Formas Sencillas de Comunicarse",
+      "appointmentBannerTitle": "¿Listo para Programar su Cita?",
+      "appointmentBannerLead": "Para proteger su privacidad médica y evitar formularios web sin cifrado, coordinamos citas directamente por teléfono y mediante el portal seguro MyChart de Community Health System."
+    },
+    "teamPage": {
+      "metaTitle": "Nuestro Equipo y Cardiólogos | ACS Cardiology — Clovis, CA",
+      "metaDesc": "Conozca a la Dra. Teresa Daniele, Dra. Siri Kunchakarra, Dr. Richard Kiel, nuestra Enfermera Practicante y el equipo clínico de ACS Cardiology en Clovis, CA.",
+      "eyebrow": "Nuestros Especialistas y Personal",
+      "title": "Especialistas con Experiencia, Atención Humana",
+      "lead": "Tres cardiólogos certificados junto con nuestra Enfermera Practicante y un equipo dedicado de asistentes médicos, tecnólogos y coordinadores.",
+      "certificationsLabel": "Certificaciones y Subespecialidades",
+      "specialtiesLabel": "Áreas Clínicas",
+      "privilegesLabel": "Privilegios Hospitalarios"
+    },
+    "servicesPage": {
+      "metaTitle": "Servicios Cardiológicos y Preparación de Pruebas | ACS Cardiology",
+      "metaDesc": "Ecocardiografía, prueba de esfuerzo, esfuerzo nuclear, monitores Holter y de eventos, ultrasonido vascular, clínica de dispositivos, TC y RM Cardíaca en Clovis y Fresno.",
+      "eyebrow": "Diagnósticos y Programas Preventivos",
+      "title": "Servicios e Instrucciones de Preparación",
+      "lead": "La mayoría de los estudios cardíacos se realizan cómodamente en nuestra oficina de Clovis con nuestros propios tecnólogos y guías claras paso a paso para cada prueba.",
+      "inOfficeHeading": "Diagnósticos en Oficina y Clínica de Dispositivos",
+      "hospitalHeading": "Imagen Cardíaca Avanzada en Hospital (Interpretada por ACS)",
+      "preventiveHeading": "Cardiología Preventiva y Bienestar",
+      "prepBadge": "Incluye Instrucciones de Preparación",
+      "durationLabel": "Duración Estimada",
+      "whatItIsLabel": "Qué Es",
+      "whatToExpectLabel": "Qué Esperar",
+      "howToPrepareLabel": "Cómo Prepararse",
+      "reviewedByLabel": "Revisión Clínica",
+      "backToServices": "← Volver a Todos los Servicios y Preparaciones"
+    },
+    "educationPage": {
+      "metaTitle": "Educación Cardíaca para Pacientes | ACS Cardiology",
+      "metaDesc": "Guías prácticas sobre hipertensión, insuficiencia cardíaca, salud cardíaca femenina, cardio-oncología, prevención y bienestar de ACS Cardiology.",
+      "eyebrow": "Biblioteca de Educación al Paciente",
+      "title": "Guías Claras y Prácticas para la Salud del Corazón",
+      "lead": "Orientación sencilla para preparar sus citas, llevar control en casa y colaborar activamente con su cardiólogo, acompañada de recursos confiables de ACC CardioSmart.",
+      "keyTakeawaysLabel": "Pasos Prácticos para Pacientes",
+      "trustedLinksHeading": "Recursos Nacionales Confiables",
+      "disclaimer": "La información educativa en esta página tiene fines informativos generales y no sustituye el consejo médico individualizado de su cardiólogo. Ante síntomas urgentes, llame al 911."
+    },
+    "referringPage": {
+      "metaTitle": "Para Médicos Referentes | ACS Cardiology — Clovis y Fresno, CA",
+      "metaDesc": "Refiera pacientes a ACS Cardiology en Clovis por fax (559) 853-6659 o Epic de Community Health System. Cardiología Femenina, Cardio-Oncología, Imagen Avanzada e Insuficiencia Cardíaca.",
+      "eyebrow": "Para Médicos Referentes y Equipos Clínicos",
+      "title": "Referencias Especializadas Ágiles y Colaboración Directa",
+      "lead": "Colaboramos estrechamente con médicos de cabecera, oncólogos, gineco-obstetras y hospitalistas del Valle Central, brindando consultas oportunas y reportes claros.",
+      "howToReferTitle": "Cómo Enviar una Referencia",
+      "faxCardTitle": "Referencia por Fax (Consultorios Externos)",
+      "faxSteps": [
+        "Envíe por fax el formulario de referencia y registros clínicos al (559) 853-6659.",
+        "Incluya datos demográficos, copia de tarjeta de seguro (frente y reverso), nota clínica reciente, laboratorios, ECG y estudios previos.",
+        "Para casos urgentes de cardio-oncología o insuficiencia cardíaca, llame directamente al (559) 571-1524."
+      ],
+      "epicCardTitle": "Usuarios de Epic en Community Health System",
+      "epicSteps": [
+        "Los consultorios dentro de la red Epic de Community Health System pueden enviar referencias directamente a Advanced Cardiovascular Specialists of Central California (Clovis).",
+        "Las notas de consulta y resultados diagnósticos quedan integrados en Epic para una continuidad fluida."
+      ],
+      "routingTitle": "Guía Rápida por Subespecialidad",
+      "routingSubtitle": "Utilice esta guía para dirigir su referencia o marque 'Primera Disponibilidad / Triaje por Subespecialidad' en el formulario.",
+      "routingRows": [
+        {
+          "program": "Salud Cardiovascular de la Mujer y Cardiología Preventiva",
+          "indications": "Síntomas atípicos en mujeres, enfermedad microvascular, antecedentes de preeclampsia/riesgo gestacional, prevención y control de lípidos",
+          "specialists": "Dra. Teresa Daniele, MD, FACC · Dra. Siri Kunchakarra, MD"
+        },
+        {
+          "program": "Cardio-Oncología e Imagen Cardíaca Avanzada",
+          "indications": "Evaluación basal o vigilancia durante quimioterapia, inmunoterapia o radioterapia torácica; Angio-TC Coronaria y RM Cardíaca",
+          "specialists": "Dra. Siri Kunchakarra, MD (Privilegios en Community Health System y Saint Agnes)"
+        },
+        {
+          "program": "Insuficiencia Cardíaca Avanzada, Miocardiopatías y Trasplante",
+          "indications": "Optimización de insuficiencia cardíaca, hospitalizaciones recurrentes, miocardiopatías complejas, CardioMEMS, LVAD y trasplante",
+          "specialists": "Dr. Richard Kiel, MD"
+        },
+        {
+          "program": "Cardiología General, Monitoreo de Ritmo y Seguimiento",
+          "indications": "Hipertensión, colesterol, enfermedad coronaria, válvulas, fibrilación auricular, clínica de dispositivos y seguimiento ambulatorio",
+          "specialists": "Todos los Médicos de ACS y Enfermera Practicante"
+        }
+      ]
+    },
+    "referralForm": {
+      "metaTitle": "Formulario de Referencia Imprimible | ACS Cardiology",
+      "title": "Formulario de Solicitud de Referencia Médica",
+      "subtitle": "Envíe por fax el formulario completo junto con datos del paciente, seguro, nota clínica reciente y ECG al (559) 853-6659.",
+      "printBtn": "Imprimir / Guardar PDF",
+      "backBtn": "← Volver a Médicos Referentes"
+    },
+    "contactPage": {
+      "metaTitle": "Contacto, Horarios y MyChart | ACS Cardiology — Clovis, CA",
+      "metaDesc": "Visite ACS Cardiology en 729 N. Medical Center Dr W, Suite 221, Clovis, CA 93611. Llame al (559) 571-1524 o ingrese a MyChart.",
+      "eyebrow": "Pacientes y Contacto",
+      "title": "Visite Nuestra Oficina en Clovis o Use MyChart",
+      "lead": "Para proteger su privacidad médica, no utilizamos formularios web sin cifrado. Llame directamente a nuestra oficina para nuevas citas o utilice el portal seguro MyChart si ya es paciente.",
+      "newPatientsTitle": "Pacientes Nuevos y Programación de Citas",
+      "newPatientsBody": "Llame directamente a nuestra oficina de Clovis en horario laboral. Nuestro equipo verificará su seguro, le indicará si necesita referencia médica y le orientará sobre qué traer.",
+      "existingPatientsTitle": "Pacientes Actuales — Portal Seguro MyChart",
+      "existingPatientsBody": "Ingrese a MyChart de Community Health System (o la aplicación MyHealthMate) para enviar mensajes al equipo, consultar resultados, pedir resurtidos y pagar estados de cuenta.",
+      "officeDetailsTitle": "Ubicación, Horarios y Teléfonos Directos",
+      "hoursLabel": "Horario de Oficina",
+      "insuranceTitle": "Seguros y Preparación para su Primera Visita",
+      "firstVisitItems": [
+        "Identificación con foto y tarjeta(s) de seguro médico vigentes",
+        "Lista completa de medicamentos y dosis actuales (o traiga los frascos)",
+        "Resultados recientes de laboratorio, ECG o resúmenes hospitalarios externos",
+        "Sus principales preguntas o un registro reciente de presión arterial en casa"
+      ]
+    },
+    "footer": {
+      "practiceSummary": "Práctica independiente de cardiología en Clovis, Fresno y California Central: Salud Cardíaca Femenina, Cardio-Oncología, Imagen Cardíaca Avanzada e Insuficiencia Cardíaca Avanzada.",
+      "navHeading": "Explorar",
+      "programsHeading": "Programas Clínicos",
+      "contactHeading": "Oficina en Clovis",
+      "copyright": "Advanced Cardiovascular Specialists of Central California. Todos los derechos reservados.",
+      "phiNote": "Este sitio web es estrictamente informativo y no recopila ni almacena información médica protegida (PHI)."
+    }
+  }
+}

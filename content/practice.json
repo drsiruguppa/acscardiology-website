@@ -1,0 +1,131 @@
+{
+  "siteUrl": "https://www.acscardiology.com",
+  "shortName": "ACS Cardiology",
+  "name": {
+    "en": "Advanced Cardiovascular Specialists of Central California",
+    "es": "Especialistas Cardiovasculares Avanzados de California Central"
+  },
+  "tagline": {
+    "en": "Specialized Heart Care, Delivered with Personal Dedication",
+    "es": "Cuidado Cardíaco Especializado con Dedicación Personal"
+  },
+  "address": {
+    "street": "729 N. Medical Center Drive West, Suite 221",
+    "city": "Clovis",
+    "state": "CA",
+    "zip": "93611",
+    "full": "729 N. Medical Center Drive West, Suite 221, Clovis, CA 93611",
+    "mapsQueryUrl": "https://www.google.com/maps/search/?api=1&query=729+N+Medical+Center+Dr+W+Suite+221+Clovis+CA+93611",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=729+N+Medical+Center+Dr+W+Suite+221,+Clovis,+CA+93611&t=&z=15&ie=UTF8&iwloc=&output=embed&hl=en"
+  },
+  "contact": {
+    "phoneDisplay": "(559) 571-1524",
+    "phoneHref": "tel:+15595711524",
+    "faxDisplay": "(559) 853-6659",
+    "email": "info@acscardiology.com"
+  },
+  "epic": {
+    "systemName": {
+      "en": "Community Health System",
+      "es": "Community Health System"
+    },
+    "myChartUrl": "https://mychart.communitymedical.org/mychart/",
+    "myHealthMateName": "MyHealthMate",
+    "description": {
+      "en": "ACS Cardiology operates on Community Health System's Epic electronic health record. Existing patients can view test results, request prescription refills, message the care team, and manage appointments securely through MyChart.",
+      "es": "ACS Cardiology opera con el sistema Epic de Community Health System. Los pacientes actuales pueden ver resultados de pruebas, solicitar resurtidos, enviar mensajes al equipo y gestionar citas de forma segura mediante MyChart."
+    }
+  },
+  "hours": {
+    "confirmed": false,
+    "note": {
+      "en": "Monday – Friday: 8:00 AM – 5:00 PM (Office hours placeholder — please confirm exact schedule before launch)",
+      "es": "Lunes a Viernes: 8:00 AM – 5:00 PM (Horario provisional — confirmar horario exacto antes del lanzamiento)"
+    },
+    "rows": [
+      {
+        "days": { "en": "Monday – Friday", "es": "Lunes – Viernes" },
+        "time": { "en": "8:00 AM – 5:00 PM*", "es": "8:00 AM – 5:00 PM*" }
+      },
+      {
+        "days": { "en": "Saturday – Sunday", "es": "Sábado – Domingo" },
+        "time": { "en": "Closed", "es": "Cerrado" }
+      }
+    ]
+  },
+  "insurance": {
+    "confirmed": false,
+    "summary": {
+      "en": "We accept Medicare and most major commercial PPO, HMO, and regional health plans serving Fresno and Clovis. Because plan participation can vary by tier, please call our office at (559) 571-1524 prior to your visit to verify your specific coverage and referral requirements.",
+      "es": "Aceptamos Medicare y la mayoría de los principales planes comerciales PPO, HMO y seguros regionales en Fresno y Clovis. Debido a que la cobertura puede variar según el plan, llame a nuestra oficina al (559) 571-1524 antes de su visita para verificar su seguro y requisitos de referencia."
+    },
+    "placeholderNote": {
+      "en": "Office checklist: Confirm specific accepted health plans (e.g., Medicare, Blue Shield of California, Anthem Blue Cross, Aetna, Cigna, UnitedHealthcare, Santé / Key Medical Group) before launch.",
+      "es": "Nota de oficina: Confirmar la lista exacta de seguros aceptados antes del lanzamiento."
+    }
+  },
+  "hospitalPrivileges": [
+    {
+      "name": "Community Regional Medical Center",
+      "system": "Community Health System",
+      "city": "Fresno, CA",
+      "scope": {
+        "en": "All ACS Cardiology Physicians",
+        "es": "Todos los Cardiólogos de ACS Cardiology"
+      }
+    },
+    {
+      "name": "Clovis Community Medical Center",
+      "system": "Community Health System",
+      "city": "Clovis, CA",
+      "scope": {
+        "en": "All ACS Cardiology Physicians",
+        "es": "Todos los Cardiólogos de ACS Cardiology"
+      }
+    },
+    {
+      "name": "Fresno Heart & Surgical Hospital",
+      "system": "Community Health System",
+      "city": "Fresno, CA",
+      "scope": {
+        "en": "All ACS Cardiology Physicians",
+        "es": "Todos los Cardiólogos de ACS Cardiology"
+      }
+    },
+    {
+      "name": "Saint Agnes Medical Center",
+      "system": "Saint Agnes Health",
+      "city": "Fresno, CA",
+      "scope": {
+        "en": "Dr. Siri Kunchakarra, MD",
+        "es": "Dra. Siri Kunchakarra, MD"
+      }
+    }
+  ],
+  "emergencyNotice": {
+    "en": "Medical Emergency? If you are experiencing chest pain, shortness of breath, fainting, or sudden weakness, call 911 or go to the nearest emergency room immediately. Do not use MyChart or email for urgent medical concerns.",
+    "es": "¿Emergencia médica? Si tiene dolor en el pecho, dificultad para respirar, desmayo o debilidad repentina, llame al 911 o acuda de inmediato a la sala de emergencias más cercana. No utilice MyChart ni el correo electrónico para urgencias médicas."
+  },
+  "compliance": {
+    "privacyNotice": {
+      "title": {
+        "en": "Notice of Privacy Practices (HIPAA)",
+        "es": "Aviso de Prácticas de Privacidad (HIPAA)"
+      },
+      "body": {
+        "en": "We protect the privacy and security of your medical information in accordance with federal HIPAA regulations and California law. This website does not collect or store personal health information (PHI). A printed copy of our Notice of Privacy Practices is available at check-in or upon request by calling (559) 571-1524.",
+        "es": "Protegemos la privacidad y seguridad de su información médica conforme a las normas federales HIPAA y las leyes de California. Este sitio web no recopila ni almacena información médica protegida (PHI). Puede solicitar una copia impresa de nuestro Aviso de Prácticas de Privacidad en recepción o llamando al (559) 571-1524."
+      }
+    },
+    "goodFaithEstimate": {
+      "title": {
+        "en": "No Surprises Act & Good Faith Estimate",
+        "es": "Ley No Surprises y Estimación de Buena Fe"
+      },
+      "body": {
+        "en": "Under federal law, uninsured or self-pay patients have the right to receive a Good Faith Estimate explaining how much scheduled medical care will cost before services are provided. Contact our billing team at (559) 571-1524 for details.",
+        "es": "Conforme a la ley federal, los pacientes sin seguro médico o que pagan por cuenta propia tienen derecho a recibir una Estimación de Buena Fe sobre el costo esperado de sus servicios médicos programados. Llame al (559) 571-1524 para más detalles."
+      }
+    }
+  }
+}

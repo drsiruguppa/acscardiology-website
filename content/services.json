@@ -1,0 +1,478 @@
+[
+  {
+    "slug": "echocardiography",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Echocardiography (Transthoracic Echo)", "es": "Ecocardiografía (Eco Transtorácico)" },
+    "shortSummary": {
+      "en": "Painless ultrasound imaging of your heart chambers, valves, and pumping function—performed comfortably in our Clovis office.",
+      "es": "Ultrasonido indoloro de las cámaras, válvulas y función de bombeo del corazón—realizado cómodamente en nuestra oficina de Clovis."
+    },
+    "duration": { "en": "30–45 minutes", "es": "30–45 minutos" },
+    "whatItIs": {
+      "en": "An echocardiogram uses safe, high-frequency sound waves (ultrasound)—with zero radiation—to create moving images of your heart. It allows your cardiologist to evaluate heart muscle strength (ejection fraction), valve structure, blood flow patterns, and pressure inside the heart.",
+      "es": "Un ecocardiograma utiliza ondas de ultrasonido seguras—sin radiación—para crear imágenes en movimiento de su corazón. Permite a su cardiólogo evaluar la fuerza del músculo cardíaco, el estado de las válvulas y el flujo sanguíneo."
+    },
+    "whatToExpect": {
+      "en": "You will lie comfortably on an exam table while our cardiac sonographer places a small amount of warm gel on your chest and gently moves a handheld ultrasound transducer across different views. You may hear swishing sounds as Doppler technology measures blood flow. There is no recovery time—you can drive and resume normal activities right away.",
+      "es": "Se recostará cómodamente en una camilla mientras nuestro sonografista aplica un poco de gel tibio en el pecho y desliza suavemente el transductor de ultrasonido. No hay tiempo de recuperación y puede volver a sus actividades normales de inmediato."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "No fasting is required—eat, drink, and take all regular medications as prescribed unless your cardiologist specifically instructs otherwise.",
+        "Wear a comfortable two-piece outfit (separate shirt and pants/skirt) so you can easily change into a chest gown.",
+        "Avoid applying lotions, oils, or powders to your chest on the morning of your test so EKG leads adhere cleanly.",
+        "Arrive 15 minutes early with your photo ID, insurance card, and current medication list."
+      ],
+      "es": [
+        "No requiere ayuno: coma, beba y tome sus medicamentos habituales salvo indicación contraria de su cardiólogo.",
+        "Use ropa cómoda de dos piezas (blusa o camisa separada) para cambiarse con facilidad.",
+        "Evite aplicar cremas, aceites o talco en el pecho la mañana del examen para que los electrodos se adhieran bien.",
+        "Llegue 15 minutos antes con su identificación, tarjeta de seguro y lista de medicamentos."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC & Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "treadmill-stress-test",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Treadmill Exercise Stress Test", "es": "Prueba de Esfuerzo en Banda" },
+    "shortSummary": {
+      "en": "Supervised treadmill testing that evaluates how your heart rhythm, blood pressure, and circulation respond to physical exertion.",
+      "es": "Prueba supervisada en caminadora que evalúa cómo responden el ritmo cardíaco, la presión arterial y la circulación al ejercicio."
+    },
+    "duration": { "en": "30–45 minutes", "es": "30–45 minutos" },
+    "whatItIs": {
+      "en": "An exercise stress test tracks your heart's electrical activity (EKG) and blood pressure while you walk on a treadmill whose speed and incline gradually increase. It helps assess exercise capacity, investigate exertional chest discomfort or shortness of breath, and detect exercise-induced rhythm changes.",
+      "es": "La prueba de esfuerzo registra la actividad eléctrica del corazón (ECG) y la presión arterial mientras camina en una banda que incrementa gradualmente la velocidad e inclinación. Ayuda a evaluar su capacidad de ejercicio y síntomas con el esfuerzo."
+    },
+    "whatToExpect": {
+      "en": "Small adhesive EKG sensors are placed on your chest and a blood pressure cuff on your arm. You begin walking slowly and the workload increases gently every few minutes under close clinical monitoring. You can let the team know at any time if you feel fatigued, dizzy, or uncomfortable.",
+      "es": "Se colocan pequeños electrodos adhesivos en el pecho y un brazalete de presión arterial en el brazo. Comenzará caminando despacio bajo monitoreo continuo y podrá avisar en cualquier momento si siente cansancio o molestia."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Avoid heavy meals for 2–3 hours prior to testing; a light snack and water are generally fine unless told otherwise.",
+        "Avoid caffeine (coffee, tea, soda, energy drinks, chocolate) and tobacco/nicotine for at least 12 hours before the test.",
+        "Check with our office about whether to hold beta-blockers or certain heart-rate medications before your test—never stop medications without explicit instructions from our team.",
+        "Wear supportive walking or running shoes and loose, comfortable two-piece exercise attire. Do not apply chest lotion or oil."
+      ],
+      "es": [
+        "Evite comidas pesadas 2 a 3 horas antes de la prueba; puede tomar agua o un refrigerio ligero salvo otra indicación.",
+        "Evite cafeína (café, té, refrescos, chocolate) y tabaco/nicotina al menos 12 horas antes.",
+        "Consulte con nuestra oficina si debe suspender algún medicamento (como betabloqueadores) antes del estudio; nunca suspenda medicinas sin indicación médica.",
+        "Use tenis cómodos para caminar y ropa deportiva de dos piezas. No aplique cremas en el pecho."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "treadmill-stress-echo",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Treadmill Stress Echocardiogram", "es": "Ecocardiograma de Esfuerzo en Banda" },
+    "shortSummary": {
+      "en": "Combines treadmill exercise with targeted before-and-after heart ultrasound images for higher diagnostic accuracy—without radiation.",
+      "es": "Combina ejercicio en banda con imágenes de ultrasonido cardíaco antes y después para mayor precisión diagnóstica—sin radiación."
+    },
+    "duration": { "en": "45–60 minutes", "es": "45–60 minutos" },
+    "whatItIs": {
+      "en": "A stress echocardiogram pairs an exercise treadmill test with ultrasound imaging of the heart at rest and immediately at peak exercise. Comparing the two sets of moving images shows how well every region of the heart muscle receives blood flow under stress and how heart valves behave during exertion.",
+      "es": "El ecocardiograma de esfuerzo combina la caminata en banda con imágenes de ultrasonido en reposo e inmediatamente después del esfuerzo máximo, permitiendo ver con precisión cómo trabaja el músculo cardíaco y las válvulas bajo demanda."
+    },
+    "whatToExpect": {
+      "en": "First, resting ultrasound images of your heart are captured. Next, you walk on the treadmill until reaching your target heart rate or fatigue. Immediately afterward, you lie back down quickly while our sonographer captures peak-exercise ultrasound views within 60–90 seconds.",
+      "es": "Primero se toman imágenes de ultrasonido en reposo. Luego caminará en la banda hasta alcanzar su frecuencia objetivo o fatiga, e inmediatamente volverá a la camilla para capturar las imágenes de esfuerzo."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Avoid heavy meals for 3–4 hours before your appointment (small sips of water are fine).",
+        "Avoid caffeine and nicotine/tobacco for 12–24 hours prior to testing.",
+        "Confirm with our office ahead of time whether any heart-rate medications (such as beta-blockers) should be temporarily held—do not stop medications on your own.",
+        "Wear supportive sneakers and comfortable two-piece clothing. Avoid chest lotions or oils so EKG electrodes stick properly."
+      ],
+      "es": [
+        "Evite comidas pesadas de 3 a 4 horas antes de su cita (puede beber pequeños sorbos de agua).",
+        "Evite cafeína y nicotina/tabaco de 12 a 24 horas antes del examen.",
+        "Confirme con nuestra oficina si debe pausar algún medicamento para la frecuencia cardíaca; nunca lo suspenda sin autorización.",
+        "Use tenis deportivos y ropa cómoda de dos piezas. No aplique cremas ni aceites en el pecho."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC & Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "nuclear-stress-test",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Nuclear Stress Test (Exercise or Pharmacologic)", "es": "Prueba de Esfuerzo Nuclear (Ejercicio o Farmacológica)" },
+    "shortSummary": {
+      "en": "Detailed myocardial perfusion imaging comparing blood flow to your heart muscle at rest and during exercise or medication-simulated stress.",
+      "es": "Imágenes detalladas de perfusión miocárdica que comparan el flujo sanguíneo del corazón en reposo y bajo esfuerzo físico o farmacológico."
+    },
+    "duration": { "en": "3–4 hours (rest & stress imaging phases)", "es": "3–4 horas (fases de reposo y esfuerzo)" },
+    "whatItIs": {
+      "en": "A nuclear stress test (myocardial perfusion imaging) uses a very small, safe dose of a radioactive tracer and a specialized camera to map blood flow into the heart muscle at rest and during stress. For patients unable to walk on a treadmill, a gentle short-acting medication safely simulates exercise without requiring vigorous physical exertion.",
+      "es": "La prueba de esfuerzo nuclear utiliza una dosis mínima y segura de marcador para evaluar el flujo sanguíneo del corazón en reposo y bajo esfuerzo. Si no puede caminar en banda, un medicamento seguro de corta acción simula el esfuerzo."
+    },
+    "whatToExpect": {
+      "en": "An IV line is placed in your arm for the imaging tracer. You will have resting camera images taken, followed by either treadmill walking or a short medication infusion, and then a second set of camera images. Plan for a relaxed half-day visit and bring a book or phone charger.",
+      "es": "Se coloca una vía intravenosa en el brazo para el marcador. Se toman imágenes en reposo, luego la fase de esfuerzo (caminadora o medicamento) y después una segunda serie de imágenes. Reserve media mañana o tarde tranquila."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "STRICT NO CAFFEINE for 24 full hours before your test: no coffee (including decaf), tea (including iced/green/herbal blends with caffeine), cola/Mountain Dew, chocolate, energy drinks, or caffeine-containing pain relievers (such as Excedrin or Anacin). Caffeine can interfere with pharmacologic stress agents and require rescheduling.",
+        "Fast (no food) for at least 4 hours prior to your appointment; plain water is permitted unless instructed otherwise.",
+        "If you have diabetes or take beta-blockers, calcium-channel blockers, nitrates, or theophylline, call our office at (559) 571-1524 at least 48 hours ahead for personalized medication instructions.",
+        "Wear comfortable two-piece clothing with no metal zippers/buttons across the chest and supportive walking shoes. Bring a light snack to eat after your stress phase if instructed."
+      ],
+      "es": [
+        "CERO CAFEÍNA durante 24 horas completas antes del estudio: sin café (ni descafeinado), té, refrescos de cola, chocolate, bebidas energéticas ni analgésicos con cafeína (como Excedrin). La cafeína interfiere con el medicamento del estudio.",
+        "Ayune de alimentos al menos 4 horas antes de su cita; puede beber agua natural salvo indicación contraria.",
+        "Si tiene diabetes o toma betabloqueadores, nitratos o bloqueadores de calcio, llame al (559) 571-1524 con 48 horas de anticipación para instrucciones exactas.",
+        "Use ropa cómoda de dos piezas sin metales en el pecho y tenis para caminar."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC & Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "holter-monitor",
+    "category": "in-office",
+    "locationLabel": { "en": "Fitted In-Office", "es": "Colocado en Oficina" },
+    "name": { "en": "Holter Monitor (Continuous Rhythm Monitoring)", "es": "Monitor Holter (Monitoreo Continuo del Ritmo)" },
+    "shortSummary": {
+      "en": "Lightweight, wearable continuous EKG recording over 24–48 hours (or multi-day patch) to capture daily heart rhythm patterns.",
+      "es": "Dispositivo portátil ligero que registra continuamente su ritmo cardíaco durante 24–48 horas o varios días en su rutina normal."
+    },
+    "duration": { "en": "15-minute fitting; worn 24–48 hours (or as prescribed)", "es": "Colocación de 15 minutos; uso por 24–48 horas (o según indicación)" },
+    "whatItIs": {
+      "en": "A Holter monitor continuously records every heartbeat while you go about your normal daily routine and sleep. Because irregular heartbeats (arrhythmias) often do not happen during a brief 10-second office EKG, continuous monitoring helps identify atrial fibrillation, premature beats, or slow/fast rhythms linked to palpitations or dizziness.",
+      "es": "El monitor Holter registra continuamente cada latido durante su rutina diaria y el sueño, ayudando a detectar arritmias como fibrilación auricular o latidos irregulares que no aparecen en un ECG breve de consultorio."
+    },
+    "whatToExpect": {
+      "en": "Our staff gently preps your chest skin and applies small sensors or an adhesive wireless patch. You carry on with normal everyday life while jotting down any symptoms (palpitations, lightheadedness, chest flutter) and the time they occur, then return the monitor as directed.",
+      "es": "Nuestro equipo prepara suavemente la piel del pecho y coloca los sensores o parche adhesivo. Continuará su rutina habitual anotando cualquier síntoma y la hora en que ocurre, y devolverá el monitor según las indicaciones."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Shower or bathe before your fitting appointment—depending on the specific monitor model, you may need to keep it dry while wearing it.",
+        "Do NOT apply body lotions, oils, creams, or powders to your chest on the day of placement so the sensors stay securely attached.",
+        "Wear a loose, comfortable shirt that buttons or opens easily.",
+        "Ask our staff at placement whether your specific device is water-resistant for brief showers or must remain completely dry."
+      ],
+      "es": [
+        "Báñese antes de su cita de colocación; según el modelo de monitor, podría ser necesario mantenerlo seco durante el uso.",
+        "NO aplique cremas, aceites ni talco en el pecho el día de la colocación para asegurar buena adhesión.",
+        "Use una camisa o blusa suelta y cómoda.",
+        "Confirme con nuestro equipo si su modelo específico resiste duchas breves o debe mantenerse completamente seco."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "event-monitor",
+    "category": "in-office",
+    "locationLabel": { "en": "Fitted In-Office", "es": "Colocado en Oficina" },
+    "name": { "en": "Cardiac Event Monitor (Extended Ambulatory Monitor)", "es": "Monitor de Eventos Cardíacos (Monitoreo Extendido)" },
+    "shortSummary": {
+      "en": "Extended multi-day to multi-week wearable heart rhythm monitoring designed to catch occasional or infrequent palpitations and dizziness.",
+      "es": "Monitoreo portátil extendido durante varios días o semanas diseñado para captar palpitaciones o mareos poco frecuentes."
+    },
+    "duration": { "en": "15-minute fitting; typically worn 7–30 days", "es": "Colocación de 15 minutos; uso típico de 7–30 días" },
+    "whatItIs": {
+      "en": "When symptoms like racing heartbeats, skipped beats, or fainting spells occur only occasionally—once a week or a few times a month—an extended event monitor or mobile cardiac telemetry patch tracks your heart rhythm over 1 to 4 weeks and allows you to mark symptoms with the press of a button.",
+      "es": "Cuando síntomas como palpitaciones o mareos ocurren solo ocasionalmente, un monitor de eventos extendido vigila su ritmo cardíaco durante 1 a 4 semanas y le permite marcar el momento exacto de cada síntoma."
+    },
+    "whatToExpect": {
+      "en": "Placement takes about 15 minutes in our Clovis office. Our team walks you through how to log symptoms, change patches if needed, and return or mail back the monitor once your monitoring window finishes.",
+      "es": "La colocación toma alrededor de 15 minutos en nuestra oficina de Clovis. Nuestro personal le explicará cómo registrar síntomas y devolver el dispositivo al terminar."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Bathe or shower prior to your office visit and avoid applying lotions, oils, or powders to your chest.",
+        "Wear loose, comfortable clothing on placement day.",
+        "Keep a simple symptom log (time, activity, and what you felt) whenever you trigger an event button.",
+        "Follow our staff's device-specific instructions regarding showering, swimming (always avoid soaking/submerging), and timely return of the unit."
+      ],
+      "es": [
+        "Báñese antes de su cita y evite cremas, aceites o talco en el pecho.",
+        "Use ropa suelta y cómoda el día de colocación.",
+        "Lleve un registro sencillo de síntomas (hora, actividad y sensación) cada vez que marque un evento.",
+        "Siga las instrucciones específicas sobre ducha, evitar sumergir el dispositivo y devolverlo a tiempo."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "ekg",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Electrocardiogram (EKG / ECG)", "es": "Electrocardiograma (ECG / EKG)" },
+    "shortSummary": {
+      "en": "Quick, painless 12-lead recording of your heart's electrical rhythm—often completed right during your consultation.",
+      "es": "Registro rápido e indoloro de 12 derivaciones de la actividad eléctrica del corazón, realizado durante su consulta."
+    },
+    "duration": { "en": "5–10 minutes", "es": "5–10 minutos" },
+    "whatItIs": {
+      "en": "An electrocardiogram records the electrical signals that coordinate each heartbeat. It detects arrhythmias, conduction delays, signs of prior heart strain, and baseline rhythm changes in just minutes.",
+      "es": "El electrocardiograma registra las señales eléctricas de cada latido y permite detectar arritmias, bloqueos de conducción o cambios basales en cuestión de minutos."
+    },
+    "whatToExpect": {
+      "en": "Small soft electrode stickers are placed briefly on your chest, arms, and legs while you lie still for about 10 seconds. It is completely painless and reviewed promptly by your cardiologist.",
+      "es": "Se colocan pequeños electrodos adhesivos en pecho, brazos y piernas mientras descansa unos segundos. Es completamente indoloro."
+    },
+    "prepRequired": false,
+    "prepSteps": {
+      "en": [
+        "No fasting or special preparation is needed.",
+        "Avoid heavy skin lotion on your chest or ankles on the morning of your visit so stickers adhere comfortably."
+      ],
+      "es": [
+        "No requiere ayuno ni preparación especial.",
+        "Evite cremas espesas en el pecho o tobillos la mañana de su cita."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "carotid-ultrasound",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Carotid Ultrasound", "es": "Ultrasonido Carotídeo" },
+    "shortSummary": {
+      "en": "Non-invasive ultrasound screening of the carotid arteries in your neck to evaluate plaque buildup and stroke risk.",
+      "es": "Ultrasonido no invasivo de las arterias carótidas del cuello para evaluar placas y riesgo de accidente cerebrovascular."
+    },
+    "duration": { "en": "30 minutes", "es": "30 minutos" },
+    "whatItIs": {
+      "en": "Carotid duplex ultrasound uses safe sound waves to examine blood flow and check for plaque narrowing in the major arteries supplying blood to the brain.",
+      "es": "El ultrasonido Doppler carotídeo emplea ondas de sonido seguras para examinar el flujo sanguíneo y detectar estrechamientos en las arterias que llevan sangre al cerebro."
+    },
+    "whatToExpect": {
+      "en": "You lie comfortably with your neck gently tilted while warm gel and an ultrasound probe glide smoothly along each side of your neck. No radiation, needles, or recovery time.",
+      "es": "Se recuesta cómodamente mientras se desliza suavemente el transductor con gel tibio por ambos lados del cuello. Sin radiación ni agujas."
+    },
+    "prepRequired": false,
+    "prepSteps": {
+      "en": [
+        "No fasting required—take all medications as usual.",
+        "Wear an open-collar shirt or top and avoid necklaces or turtlenecks."
+      ],
+      "es": [
+        "No requiere ayuno; tome sus medicamentos normalmente.",
+        "Use una camisa de cuello abierto y evite collares o cuellos de tortuga."
+      ]
+    },
+    "reviewedBy": "Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "vascular-ultrasound",
+    "category": "in-office",
+    "locationLabel": { "en": "Performed In-Office", "es": "En Nuestra Oficina" },
+    "name": { "en": "Vascular Ultrasound (Arterial & Venous Studies)", "es": "Ultrasonido Vascular (Estudios Arteriales y Venosos)" },
+    "shortSummary": {
+      "en": "Targeted Doppler ultrasound evaluating circulation in the legs and major vessels for peripheral artery disease (PAD) or venous concerns.",
+      "es": "Ultrasonido Doppler dirigido para evaluar la circulación en piernas y vasos principales ante enfermedad arterial periférica o venosa."
+    },
+    "duration": { "en": "30–45 minutes", "es": "30–45 minutos" },
+    "whatItIs": {
+      "en": "Vascular ultrasound evaluates blood flow in peripheral arteries and veins to diagnose peripheral artery disease (PAD), leg pain with walking (claudication), swelling, or vascular narrowing.",
+      "es": "El ultrasonido vascular evalúa el flujo sanguíneo en arterias y venas periféricas para diagnosticar enfermedad arterial periférica, dolor al caminar o hinchazón."
+    },
+    "whatToExpect": {
+      "en": "Our technologist applies warm ultrasound gel and gently scans along the legs or abdomen (and may take blood pressure readings at the ankles) with zero discomfort or downtime.",
+      "es": "Nuestro tecnólogo aplica gel tibio y realiza un escaneo suave en las piernas o abdomen sin dolor ni tiempo de recuperación."
+    },
+    "prepRequired": false,
+    "prepSteps": {
+      "en": [
+        "Wear loose-fitting pants or shorts for easy access to your legs.",
+        "If an abdominal aorta or renal artery ultrasound is ordered, our staff will advise you on brief fasting beforehand."
+      ],
+      "es": [
+        "Use pantalones sueltos o shorts para facilitar el acceso.",
+        "Si se ordena ultrasonido abdominal o renal, nuestro equipo le indicará si requiere un breve ayuno."
+      ]
+    },
+    "reviewedBy": "Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "pacemaker-defibrillator-clinic",
+    "category": "in-office",
+    "locationLabel": { "en": "In-Office & Remote", "es": "En Oficina y Remoto" },
+    "name": { "en": "Pacemaker, Defibrillator (ICD) & Remote Device Clinic", "es": "Clínica de Marcapasos, Desfibrilador (DAI) y Monitoreo Remoto" },
+    "shortSummary": {
+      "en": "Ongoing in-office interrogations, programming optimization, battery checks, and remote home monitoring for cardiac implantable devices.",
+      "es": "Revisiones periódicas en oficina, programación, control de batería y monitoreo remoto desde casa para dispositivos cardíacos."
+    },
+    "duration": { "en": "20–30 minutes", "es": "20–30 minutos" },
+    "whatItIs": {
+      "en": "Patients with pacemakers, implantable cardioverter-defibrillators (ICDs), or cardiac resynchronization devices (CRT) receive dedicated device surveillance to check battery life, lead integrity, rhythm logs, and tailored programming.",
+      "es": "Los pacientes con marcapasos, desfibriladores (DAI) o dispositivos de resincronización reciben seguimiento especializado de batería, cables, registros de ritmo y programación personalizada."
+    },
+    "whatToExpect": {
+      "en": "A small telemetry wand is held gently over your clothing above the device to read its diagnostic memory painlessly—no needles or incisions involved.",
+      "es": "Se coloca suavemente un lector inalámbrico sobre su ropa encima del dispositivo para revisar sus datos sin dolor."
+    },
+    "prepRequired": false,
+    "prepSteps": {
+      "en": [
+        "Bring your device identification card and current medication list to your appointment.",
+        "Let us know if you have noticed any device tones/beeps, shocks, dizziness, or changes in home monitor connectivity."
+      ],
+      "es": [
+        "Traiga la tarjeta de identificación de su dispositivo y su lista actual de medicamentos.",
+        "Avísenos si ha escuchado alertas del dispositivo, descargas, mareos o problemas con su monitor en casa."
+      ]
+    },
+    "reviewedBy": "Richard Kiel, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "loop-recorder",
+    "category": "in-office",
+    "locationLabel": { "en": "Coordinated Procedure", "es": "Procedimiento Coordinado" },
+    "name": { "en": "Implantable Loop Recorder (ILR) Placement & Monitoring", "es": "Colocación y Monitoreo de Registrador de Bucle (ILR)" },
+    "shortSummary": {
+      "en": "Tiny, long-term under-the-skin rhythm monitor for unexplained fainting (syncope), cryptogenic stroke workup, or elusive atrial fibrillation.",
+      "es": "Pequeño monitor subcutáneo de largo plazo para desmayos inexplicables, evaluación tras accidente cerebrovascular o fibrilación auricular oculta."
+    },
+    "duration": { "en": "Brief outpatient placement; monitors up to 3+ years", "es": "Colocación ambulatoria breve; monitorea hasta 3+ años" },
+    "whatItIs": {
+      "en": "An implantable loop recorder is a slim, paperclip-sized rhythm sensor placed just beneath the skin of the left chest under local anesthesia. It silently watches your heart rhythm for several years and automatically transmits alerts to our office if a clinically significant arrhythmia occurs.",
+      "es": "Un registrador de bucle implantable es un pequeño sensor colocado justo debajo de la piel del pecho bajo anestesia local que vigila continuamente el ritmo cardíaco durante años y envía alertas automáticas a nuestra oficina."
+    },
+    "whatToExpect": {
+      "en": "Placement is a brief, minimally invasive procedure using local numbing medicine. Our staff sets up your bedside or smartphone remote transmitter and reviews simple wound care before you head home.",
+      "es": "La colocación es rápida y mínimamente invasiva con anestesia local. Nuestro equipo configura su transmisor remoto y explica los cuidados sencillos en casa."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Our office will provide specific pre-procedure instructions—including guidance regarding blood thinners (do NOT stop anticoagulants without explicit physician direction).",
+        "Wear a comfortable button-down or loose top on procedure day."
+      ],
+      "es": [
+        "Nuestra oficina le dará instrucciones previas específicas, incluyendo indicaciones sobre anticoagulantes (NO los suspenda sin orden médica).",
+        "Use una camisa cómoda de botones o suelta el día del procedimiento."
+      ]
+    },
+    "reviewedBy": "Richard Kiel, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "calcium-score-cardiac-cta",
+    "category": "hospital-based",
+    "locationLabel": { "en": "Hospital-Based Imaging · ACS Interpreted", "es": "Imagen Hospitalaria · Interpretada por ACS" },
+    "name": { "en": "Coronary Calcium Score & Cardiac CTA", "es": "Score de Calcio Coronario y Angio-TC Cardíaca" },
+    "shortSummary": {
+      "en": "High-resolution CT imaging of the coronary arteries—performed at our partner hospital imaging center and interpreted with board-certified Cardiac CT expertise.",
+      "es": "Tomografía cardíaca de alta resolución de las arterias coronarias—realizada en hospital asociado e interpretada por especialista certificada en TC Cardíaca."
+    },
+    "duration": { "en": "20–45 minutes at hospital imaging", "es": "20–45 minutos en imagenología hospitalaria" },
+    "whatItIs": {
+      "en": "A Coronary Artery Calcium (CAC) Score is a quick, non-contrast CT scan measuring calcified plaque to refine preventive risk. A Coronary CT Angiogram (Cardiac CTA) uses IV contrast to create detailed 3D views of the coronary arteries to non-invasively evaluate blockages and anatomy.",
+      "es": "El Score de Calcio mide placa calcificada sin contraste para afinar el riesgo preventivo. La Angio-TC Cardíaca utiliza contraste intravenoso para crear imágenes 3D detalladas de las arterias coronarias."
+    },
+    "whatToExpect": {
+      "en": "Scheduled by our coordinators at a local Community Health System or partner hospital imaging center. For Cardiac CTA, an IV is placed and brief medication may be given to keep your heart rate calm and crisp for crystal-clear images.",
+      "es": "Programado por nuestros coordinadores en un centro hospitalario local. Para Angio-TC se coloca una vía intravenosa y puede darse un medicamento suave para obtener imágenes nítidas."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Avoid caffeine and energy drinks for 12–24 hours prior to a Cardiac CTA so your heart rate stays steady.",
+        "Follow the hospital imaging center's fasting, hydration, and kidney-lab instructions (and any pre-scan beta-blocker ordered by your cardiologist).",
+        "Inform our team ahead of time of any contrast dye allergies, asthma, kidney disease, or erectile dysfunction medications taken within 48 hours."
+      ],
+      "es": [
+        "Evite cafeína y bebidas energéticas 12 a 24 horas antes de una Angio-TC Cardíaca.",
+        "Siga las instrucciones de ayuno, hidratación y laboratorios renales del centro de imagenología.",
+        "Informe previamente sobre alergias al medio de contraste, enfermedad renal o medicamentos recientes."
+      ]
+    },
+    "reviewedBy": "Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "cardiac-mri",
+    "category": "hospital-based",
+    "locationLabel": { "en": "Hospital-Based Imaging · ACS Interpreted", "es": "Imagen Hospitalaria · Interpretada por ACS" },
+    "name": { "en": "Cardiac MRI", "es": "Resonancia Magnética Cardíaca (RM Cardíaca)" },
+    "shortSummary": {
+      "en": "Radiation-free magnetic resonance imaging for detailed assessment of heart muscle tissue, inflammation, scar, cardiomyopathies, and valves.",
+      "es": "Resonancia magnética sin radiación para evaluación detallada del músculo cardíaco, inflamación, cicatrices, miocardiopatías y válvulas."
+    },
+    "duration": { "en": "45–60 minutes at hospital imaging", "es": "45–60 minutos en imagenología hospitalaria" },
+    "whatItIs": {
+      "en": "Cardiac MRI is the gold-standard radiation-free test for characterizing heart muscle tissue—invaluable for diagnosing myocarditis, cardiac amyloidosis, hypertrophic or infiltrative cardiomyopathy, viability after a heart attack, and complex cardio-oncology or valvular findings.",
+      "es": "La RM Cardíaca es el estudio de referencia sin radiación para caracterizar el tejido del músculo cardíaco—fundamental en miocarditis, amiloidosis, miocardiopatías y cardio-oncología."
+    },
+    "whatToExpect": {
+      "en": "Performed at a partner hospital MRI suite with ear protection and gentle breath-hold cues. Dr. Siri Kunchakarra brings dedicated Cardiac MRI board certification to interpret your scan and integrate it directly into your treatment plan.",
+      "es": "Se realiza en la unidad de resonancia del hospital con protección auditiva e indicaciones suaves de respiración. La Dra. Siri Kunchakarra aporta certificación especializada en RM Cardíaca."
+    },
+    "prepRequired": true,
+    "prepSteps": {
+      "en": [
+        "Alert our office and the MRI center ahead of time about ANY implanted metal or devices (pacemakers, ICDs, stents, aneurysm clips, cochlear implants, or metal fragments). Many modern cardiac devices are MRI-conditional and can be safely scanned with advance planning.",
+        "Leave jewelry, watches, and metallic accessories at home; let our team know early if you experience claustrophobia.",
+        "Follow the hospital's guidance on contrast and eating/drinking before your scan."
+      ],
+      "es": [
+        "Informe con anticipación sobre CUALQUIER metal o dispositivo implantado (marcapasos, DAI, stents, clips, implantes). Muchos dispositivos modernos son compatibles con RM con planificación previa.",
+        "Deje joyas y objetos metálicos en casa y avise con anticipación si padece claustrofobia.",
+        "Siga las indicaciones del centro hospitalario respecto a contraste y alimentos."
+      ]
+    },
+    "reviewedBy": "Siri Kunchakarra, MD",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  },
+  {
+    "slug": "wellness-weight-counseling",
+    "category": "preventive-clinic",
+    "locationLabel": { "en": "Preventive Cardiology Clinic", "es": "Clínica de Cardiología Preventiva" },
+    "name": { "en": "Preventive Wellness & Weight Management Counseling", "es": "Orientación de Bienestar Preventivo y Control de Peso" },
+    "shortSummary": {
+      "en": "Evidence-based cardiovascular prevention integrating nutrition, physical activity, lipid & blood pressure optimization, and sustainable metabolic health.",
+      "es": "Prevención cardiovascular basada en evidencia que integra nutrición, actividad física, control de lípidos y presión, y salud metabólica sostenible."
+    },
+    "duration": { "en": "Integrated into office visits", "es": "Integrado en consultas de oficina" },
+    "whatItIs": {
+      "en": "Preventing heart disease—or preventing a second cardiac event—starts with sustainable lifestyle and metabolic care. We partner with patients on realistic nutrition patterns, safe exercise prescriptions, blood pressure and cholesterol targets, and modern cardiometabolic weight management when clinically appropriate.",
+      "es": "Prevenir la enfermedad cardíaca comienza con salud metabólica y hábitos sostenibles. Trabajamos con cada paciente en alimentación realista, ejercicio seguro, metas de colesterol y presión, y manejo moderno del peso cardiometabólico cuando está indicado."
+    },
+    "whatToExpect": {
+      "en": "No crash diets or one-size-fits-all lectures—we build an individualized roadmap anchored in your labs, family history, medications, and daily life in the Central Valley.",
+      "es": "Sin dietas extremas ni fórmulas genéricas: diseñamos un plan personalizado basado en sus análisis, antecedentes familiares, medicamentos y estilo de vida."
+    },
+    "prepRequired": false,
+    "prepSteps": {
+      "en": [
+        "Bring recent cholesterol, A1C, or basic metabolic lab results if performed outside Community Health System.",
+        "Consider jotting down a 7-day home blood pressure log and your top wellness goals before your visit."
+      ],
+      "es": [
+        "Traiga resultados recientes de colesterol o glucosa si se realizaron fuera de Community Health System.",
+        "Si le es posible, anote sus lecturas de presión arterial en casa durante 7 días y sus metas de salud."
+      ]
+    },
+    "reviewedBy": "Teresa Daniele, MD, FACC",
+    "reviewStatus": { "en": "Draft — Pending Physician Sign-Off", "es": "Borrador — Pendiente de Aprobación Médica" }
+  }
+]

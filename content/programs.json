@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "womens-heart",
+    "eyebrow": {
+      "en": "Signature Program · Two Female Cardiologists in Fresno & Clovis",
+      "es": "Programa Insignia · Dos Cardiólogas Especialistas en Fresno y Clovis"
+    },
+    "title": {
+      "en": "Women's Cardiovascular Health",
+      "es": "Salud Cardiovascular de la Mujer"
+    },
+    "shortDescription": {
+      "en": "One of the only practices in the Central Valley with two female cardiologists—delivering evidence-based, attentive heart care tailored to how cardiovascular disease uniquely presents in women.",
+      "es": "Una de las pocas prácticas en el Valle Central con dos cardiólogas especialistas—ofreciendo atención cardíaca basada en evidencia y adaptada a cómo se manifiesta la enfermedad cardiovascular en la mujer."
+    },
+    "heroSummary": {
+      "en": "Heart disease is the leading cause of death in women, yet women's symptoms are frequently subtle, atypical, or overlooked. Led by Dr. Teresa Daniele—founder of Fresno's Women & Cardiovascular Disease Program—and Dr. Siri Kunchakarra, ACS Cardiology offers dedicated, female-led cardiovascular evaluation and long-term partnership across every stage of life.",
+      "es": "La enfermedad cardíaca es la principal causa de muerte en las mujeres, aunque sus síntomas suelen ser sutiles, atípicos o pasados por alto. Dirigido por la Dra. Teresa Daniele—fundadora del Programa de la Mujer y Enfermedad Cardiovascular en Fresno—y la Dra. Siri Kunchakarra, ACS Cardiology ofrece evaluación especializada y acompañamiento continuo en cada etapa de la vida."
+    },
+    "leadProviderIds": ["teresa-daniele", "siri-kunchakarra"],
+    "reviewedBy": "Teresa Daniele, MD, FACC & Siri Kunchakarra, MD",
+    "reviewStatus": {
+      "en": "Draft — Pending Physician Sign-Off",
+      "es": "Borrador — Pendiente de Aprobación Médica"
+    },
+    "highlights": {
+      "en": [
+        "Rare access in Fresno & Clovis to two board-certified female cardiologists dedicated to women's heart health",
+        "Evaluation of subtle or non-classic symptoms including fatigue, shortness of breath, jaw/back discomfort, and palpitations",
+        "Specialized assessment of coronary microvascular dysfunction, pregnancy-related cardiovascular risk (preeclampsia, gestational hypertension/diabetes), perimenopausal risk shifts, and autoimmune-linked heart risk",
+        "Proactive preventive risk stratification, lipid optimization, wellness counseling, and in-office diagnostic imaging"
+      ],
+      "es": [
+        "Acceso poco común en Fresno y Clovis a dos cardiólogas certificadas dedicadas a la salud cardíaca de la mujer",
+        "Evaluación de síntomas sutiles o atípicos como fatiga, falta de aire, molestia en mandíbula o espalda y palpitaciones",
+        "Valoración de disfunción microvascular coronaria, riesgo cardiovascular tras complicaciones del embarazo (preeclampsia, hipertensión o diabetes gestacional), cambios en la menopausia y enfermedades autoinmunes",
+        "Prevención proactiva, control de lípidos, orientación de bienestar e imagenología diagnóstica en oficina"
+      ]
+    },
+    "whoShouldVisit": {
+      "en": [
+        "Women with chest discomfort, unusual fatigue, dyspnea on exertion, or palpitations seeking thorough evaluation",
+        "Women with a history of preeclampsia, gestational hypertension, gestational diabetes, or early menopause",
+        "Patients with strong family history of premature heart disease, elevated cholesterol, or autoimmune conditions",
+        "Women who simply prefer building a long-term heart health partnership with a female cardiologist"
+      ],
+      "es": [
+        "Mujeres con molestias en el pecho, fatiga inusual, falta de aire al esfuerzo o palpitaciones",
+        "Mujeres con antecedentes de preeclampsia, hipertensión gestacional, diabetes gestacional o menopausia temprana",
+        "Pacientes con antecedentes familiares de enfermedad cardíaca prematura, colesterol alto o trastornos autoinmunes",
+        "Mujeres que desean construir una relación de cuidado cardíaco a largo plazo con una cardióloga"
+      ]
+    },
+    "relatedServiceSlugs": [
+      "echocardiography",
+      "treadmill-stress-echo",
+      "calcium-score-cardiac-cta",
+      "wellness-weight-counseling"
+    ]
+  },
+  {
+    "slug": "cardio-oncology-imaging",
+    "eyebrow": {
+      "en": "Precision Diagnostics & Cancer Heart Protection",
+      "es": "Diagnóstico de Precisión y Protección Cardíaca en Oncología"
+    },
+    "title": {
+      "en": "Cardio-Oncology & Advanced Cardiac Imaging",
+      "es": "Cardio-Oncología e Imagen Cardíaca Avanzada"
+    },
+    "shortDescription": {
+      "en": "Protecting your heart before, during, and after cancer treatment, backed by rare multimodality board certification in Echo, Nuclear Cardiology, Cardiac CT, and Cardiac MRI.",
+      "es": "Protegemos su corazón antes, durante y después del tratamiento oncológico, con certificaciones multimodales en Ecocardiografía, Cardiología Nuclear, TC Cardíaca y RM Cardíaca."
+    },
+    "heroSummary": {
+      "en": "Modern cancer therapies—including chemotherapy, targeted agents, immunotherapy, and chest radiation—have dramatically improved survival, but some can affect heart muscle, valves, or blood vessels. Led by Dr. Siri Kunchakarra—who holds six board certifications including Cardiac CT and Cardiac MRI—we collaborate directly with local oncologists across Community Health System and Saint Agnes Medical Center so patients can complete life-saving cancer therapy safely.",
+      "es": "Las terapias modernas contra el cáncer han mejorado notablemente la supervivencia, pero algunas pueden afectar el músculo cardíaco, las válvulas o los vasos sanguíneos. Dirigido por la Dra. Siri Kunchakarra—quien cuenta con seis certificaciones incluyendo TC y RM Cardíaca—colaboramos estrechamente con oncólogos de Community Health System y Saint Agnes Medical Center para proteger el corazón sin interrumpir tratamientos vitales."
+    },
+    "leadProviderIds": ["siri-kunchakarra"],
+    "reviewedBy": "Siri Kunchakarra, MD",
+    "reviewStatus": {
+      "en": "Draft — Pending Physician Sign-Off",
+      "es": "Borrador — Pendiente de Aprobación Médica"
+    },
+    "highlights": {
+      "en": [
+        "Baseline cardiovascular risk optimization prior to initiating anthracyclines, HER2-targeted agents, immunotherapies, or chest radiation",
+        "Proactive cardiac surveillance with echocardiography and strain/imaging assessment during active therapy",
+        "Multimodality imaging expertise across Echocardiography, Nuclear Cardiology, Coronary CTA / Calcium Scoring, and Cardiac MRI",
+        "Direct privileges at both Community Health System hospitals and Saint Agnes Medical Center for seamless inpatient and hospital-based imaging continuity"
+      ],
+      "es": [
+        "Evaluación cardiovascular inicial antes de comenzar quimioterapia, terapias dirigidas, inmunoterapia o radioterapia torácica",
+        "Vigilancia cardíaca proactiva mediante ecocardiografía y seguimiento durante el tratamiento activo",
+        "Experiencia multimodal certificada en Ecocardiografía, Cardiología Nuclear, Angio-TC Coronaria / Score de Calcio y Resonancia Magnética Cardíaca",
+        "Privilegios en todos los hospitales de Community Health System y en Saint Agnes Medical Center para continuidad integral"
+      ]
+    },
+    "whoShouldVisit": {
+      "en": [
+        "Patients newly diagnosed with cancer who are scheduled for potentially cardiotoxic chemotherapy, immunotherapy, or chest radiation",
+        "Patients experiencing shortness of breath, swelling, arrhythmias, or blood pressure changes during cancer therapy",
+        "Cancer survivors seeking long-term cardiovascular screening after past anthracycline or chest radiation exposure",
+        "Patients requiring advanced Cardiac CT/CTA or Cardiac MRI interpretation for complex coronary, valvular, or myocardial evaluation"
+      ],
+      "es": [
+        "Pacientes recién diagnosticados con cáncer programados para quimioterapia, inmunoterapia o radiación en el pecho",
+        "Pacientes con falta de aire, hinchazón, arritmias o cambios de presión durante el tratamiento oncológico",
+        "Sobrevivientes de cáncer que necesitan vigilancia cardiovascular a largo plazo",
+        "Pacientes que requieren interpretación avanzada de TC Cardíaca o Resonancia Magnética Cardíaca"
+      ]
+    },
+    "relatedServiceSlugs": [
+      "echocardiography",
+      "nuclear-stress-test",
+      "calcium-score-cardiac-cta",
+      "cardiac-mri"
+    ]
+  },
+  {
+    "slug": "advanced-heart-failure",
+    "eyebrow": {
+      "en": "Fellowship-Trained Subspecialty Care in the Central Valley",
+      "es": "Subespecialidad en el Valle Central"
+    },
+    "title": {
+      "en": "Advanced Heart Failure & Transplant Cardiology",
+      "es": "Insuficiencia Cardíaca Avanzada y Cardiología de Trasplante"
+    },
+    "shortDescription": {
+      "en": "Comprehensive, fellowship-trained subspecialty care for complex heart failure, cardiomyopathies, CardioMEMS remote monitoring, LVAD co-management, and transplant evaluation—close to home.",
+      "es": "Atención subespecializada para insuficiencia cardíaca compleja, miocardiopatías, monitoreo CardioMEMS, manejo de LVAD y evaluaciones de trasplante—cerca de casa."
+    },
+    "heroSummary": {
+      "en": "Living with heart failure or cardiomyopathy requires thoughtful, proactive management—not just reactive hospital visits. Led by Dr. Richard Kiel, who is board-certified in Advanced Heart Failure and Transplant Cardiology, ACS Cardiology delivers structured medical optimization, remote hemodynamic monitoring, and seamless coordination with regional transplant centers.",
+      "es": "Vivir con insuficiencia cardíaca o miocardiopatía requiere un manejo proactivo y estructurado, no solo visitas de emergencia al hospital. Dirigido por el Dr. Richard Kiel, certificado en Insuficiencia Cardíaca Avanzada y Cardiología de Trasplante, ofrecemos optimización terapéutica avanzada, monitoreo remoto y coordinación directa con centros de trasplante."
+    },
+    "leadProviderIds": ["richard-kiel"],
+    "reviewedBy": "Richard Kiel, MD",
+    "reviewStatus": {
+      "en": "Draft — Pending Physician Sign-Off",
+      "es": "Borrador — Pendiente de Aprobación Médica"
+    },
+    "highlights": {
+      "en": [
+        "Comprehensive evaluation and guideline-directed medical therapy (GDMT) optimization for both HFrEF and HFpEF",
+        "Diagnostic workup and long-term care for complex genetic, ischemic, infiltrative, and inflammatory cardiomyopathies",
+        "CardioMEMS remote pulmonary artery pressure monitoring to detect fluid retention early and help prevent hospitalizations",
+        "Experienced left ventricular assist device (LVAD) co-management and streamlined heart transplant evaluations"
+      ],
+      "es": [
+        "Evaluación integral y optimización de terapia médica guiada por guías clínicas para insuficiencia cardíaca",
+        "Estudio y manejo a largo plazo de miocardiopatías genéticas, isquémicas, infiltrativas e inflamatorias",
+        "Monitoreo remoto CardioMEMS para detectar retención de líquidos a tiempo y ayudar a prevenir hospitalizaciones",
+        "Manejo conjunto de dispositivos de asistencia ventricular (LVAD) y evaluaciones para trasplante cardíaco"
+      ]
+    },
+    "whoShouldVisit": {
+      "en": [
+        "Patients with newly diagnosed or worsening heart failure, reduced ejection fraction, or recurrent fluid overload",
+        "Patients hospitalized for heart failure who need close outpatient transitional follow-up in Fresno or Clovis",
+        "Individuals with suspected or confirmed cardiomyopathy, cardiac amyloidosis, or myocarditis",
+        "Patients already living with an LVAD, CardioMEMS sensor, or awaiting/following heart transplantation"
+      ],
+      "es": [
+        "Pacientes con insuficiencia cardíaca reciente o progresiva, fracción de eyección reducida o retención recurrente de líquidos",
+        "Pacientes recién egresados del hospital que necesitan seguimiento ambulatorio cercano en Fresno o Clovis",
+        "Personas con miocardiopatía, amiloidosis cardíaca o miocarditis sospechada o confirmada",
+        "Pacientes con dispositivo LVAD, sensor CardioMEMS o en evaluación/seguimiento de trasplante cardíaco"
+      ]
+    },
+    "relatedServiceSlugs": [
+      "echocardiography",
+      "cardiac-mri",
+      "pacemaker-defibrillator-clinic",
+      "ekg"
+    ]
+  }
+]
