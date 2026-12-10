@@ -930,7 +930,7 @@ p {
 
 /* Page Banner (Inner Pages) */
 .page-hero {
-  padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(2rem, 4vw, 3rem);
+  padding: clamp(1.85rem, 3.5vw, 2.85rem) 0 clamp(1.6rem, 3vw, 2.35rem);
   background:
     radial-gradient(circle at 90% 15%, rgba(213, 155, 93, 0.16), transparent 45%),
     var(--bg-sand);

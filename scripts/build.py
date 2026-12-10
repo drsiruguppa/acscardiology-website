@@ -7,6 +7,7 @@ Static site generator for Advanced Cardiovascular Specialists of Central Califor
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import shutil
@@ -21,6 +22,7 @@ DIST_DIR = ROOT / "dist"
 LANGS = ("en", "es")
 BASE_PATH = ""
 NOINDEX = False
+ASSET_HASHES: dict[str, str] = {}
 
 
 def load_json(name: str) -> Any:
@@ -48,9 +50,15 @@ def route_url(route: str, lang: str) -> str:
     return f"{BASE_PATH}{path}"
 
 
+def file_hash(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:10]
+
+
 def asset_url(asset_path: str) -> str:
     clean = asset_path.lstrip("/")
-    return f"{BASE_PATH}/{clean}"
+    ver = ASSET_HASHES.get(clean)
+    suffix = f"?v={ver}" if ver else ""
+    return f"{BASE_PATH}/{clean}{suffix}"
 
 
 def alt_lang(lang: str) -> str:
@@ -61,11 +69,11 @@ def brand_logo_html(practice: dict[str, Any], lang: str, *, variant: str = "head
     alt = esc(f'{practice["shortName"]} — {loc(practice["name"], lang)}')
     if variant == "footer":
         src = asset_url("assets/images/acs-logo-light.png")
-        return f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="1138" height="398">'
+        return f'<img class="footer-logo-img" src="{src}" alt="{alt}" width="126" height="44">'
     src = asset_url("assets/images/acs-logo.png")
     if variant == "referral":
-        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="1138" height="398">'
-    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="1138" height="398">'
+        return f'<img class="referral-logo-img" src="{src}" alt="{alt}" width="132" height="46">'
+    return f'<img class="brand-logo-img" src="{src}" alt="{alt}" width="109" height="38">'
 
 
 def ecg_svg() -> str:
@@ -1246,15 +1254,24 @@ def main() -> None:
         shutil.rmtree(DIST_DIR)
     (DIST_DIR / "assets" / "images").mkdir(parents=True, exist_ok=True)
 
-    # Copy static assets
-    shutil.copy2(SRC_DIR / "styles" / "main.css", DIST_DIR / "assets" / "main.css")
-    shutil.copy2(SRC_DIR / "js" / "site.js", DIST_DIR / "assets" / "site.js")
-    shutil.copy2(SRC_DIR / "assets" / "favicon.svg", DIST_DIR / "assets" / "favicon.svg")
+    # Copy static assets & compute cache-busting hashes
+    ASSET_HASHES.clear()
+    css_dst = DIST_DIR / "assets" / "main.css"
+    js_dst = DIST_DIR / "assets" / "site.js"
+    fav_dst = DIST_DIR / "assets" / "favicon.svg"
+    shutil.copy2(SRC_DIR / "styles" / "main.css", css_dst)
+    shutil.copy2(SRC_DIR / "js" / "site.js", js_dst)
+    shutil.copy2(SRC_DIR / "assets" / "favicon.svg", fav_dst)
+    ASSET_HASHES["assets/main.css"] = file_hash(css_dst)
+    ASSET_HASHES["assets/site.js"] = file_hash(js_dst)
+    ASSET_HASHES["assets/favicon.svg"] = file_hash(fav_dst)
     images_src = SRC_DIR / "assets" / "images"
     if images_src.exists():
         for img_file in images_src.iterdir():
             if img_file.is_file() and img_file.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".svg"}:
-                shutil.copy2(img_file, DIST_DIR / "assets" / "images" / img_file.name)
+                dst_img = DIST_DIR / "assets" / "images" / img_file.name
+                shutil.copy2(img_file, dst_img)
+                ASSET_HASHES[f"assets/images/{img_file.name}"] = file_hash(dst_img)
 
     all_routes: list[str] = [
         "",
